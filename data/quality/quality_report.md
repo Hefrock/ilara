@@ -1,6 +1,6 @@
 # Data quality report
 
-Generated 2026-11-28T21:51:18Z by `measles quality` (engine 1.0.0). Latest dashboard data as of 2026-11-25 (DOH refreshed the report 2026-11-25T18:59:10Z). Regenerated on every capture run; flags are the durable record (`data_quality_flag`).
+Generated 2026-11-29T21:54:43Z by `measles quality` (engine 1.0.0). Latest dashboard data as of 2026-11-25 (DOH refreshed the report 2026-11-25T18:59:10Z). Regenerated on every capture run; flags are the durable record (`data_quality_flag`).
 
 Reported counts are a floor. Conflicts below are shown, not resolved (I5). Rows from the sensitivity store (news-derived, secondary) are labelled with their tier and are never used in default views.
 
@@ -29,25 +29,25 @@ Reported counts are a floor. Conflicts below are shown, not resolved (I5). Rows 
 
 ## Capture freshness
 
-- cdc_measles_cases_map: last outcome unchanged, last good 2026-11-28T21:51:06Z (0 h ago)
-- cdc_measles_cases_weekly: last outcome unchanged, last good 2026-11-28T21:51:11Z (0 h ago)
-- cdc_measles_national: last outcome unchanged, last good 2026-11-28T21:50:51Z (0 h ago)
-- cdc_measles_states_config: last outcome unchanged, last good 2026-11-28T21:50:56Z (0 h ago)
-- cdc_measles_weekly_config: last outcome unchanged, last good 2026-11-28T21:51:01Z (0 h ago)
-- census_cartographic: last outcome unchanged, last good 2026-11-28T21:50:46Z (0 h ago)
-- census_commuting: last outcome unchanged, last good 2026-11-28T21:50:39Z (0 h ago)
-- census_commuting_index: last outcome changed, last good 2026-11-28T21:50:45Z (0 h ago)
-- census_popest_agesex: last outcome unchanged, last good 2026-11-28T21:50:34Z (0 h ago)
-- census_popest_totals: last outcome unchanged, last good 2026-11-28T21:50:29Z (0 h ago)
-- doh_dashboard: last outcome changed, last good 2026-11-28T20:55:51Z (1 h ago)
-- doh_han_index: last outcome unchanged, last good 2026-11-28T21:50:14Z (0 h ago)
+- cdc_measles_cases_map: last outcome unchanged, last good 2026-11-29T21:54:31Z (0 h ago)
+- cdc_measles_cases_weekly: last outcome unchanged, last good 2026-11-29T21:54:36Z (0 h ago)
+- cdc_measles_national: last outcome unchanged, last good 2026-11-29T21:54:16Z (0 h ago)
+- cdc_measles_states_config: last outcome unchanged, last good 2026-11-29T21:54:21Z (0 h ago)
+- cdc_measles_weekly_config: last outcome unchanged, last good 2026-11-29T21:54:26Z (0 h ago)
+- census_cartographic: last outcome unchanged, last good 2026-11-29T21:54:11Z (0 h ago)
+- census_commuting: last outcome unchanged, last good 2026-11-29T21:54:00Z (0 h ago)
+- census_commuting_index: last outcome changed, last good 2026-11-29T21:54:11Z (0 h ago)
+- census_popest_agesex: last outcome unchanged, last good 2026-11-29T21:53:54Z (0 h ago)
+- census_popest_totals: last outcome unchanged, last good 2026-11-29T21:53:50Z (0 h ago)
+- doh_dashboard: last outcome changed, last good 2026-11-28T20:55:51Z (25 h ago)
+- doh_han_index: last outcome unchanged, last good 2026-11-29T21:53:34Z (0 h ago)
 - doh_han_pdf: one-time backfill, last good 2026-10-07T11:55:46Z
-- doh_measles_page: last outcome unchanged, last good 2026-11-28T21:50:04Z (0 h ago)
-- doh_newsroom: last outcome unchanged, last good 2026-11-28T21:50:09Z (0 h ago)
+- doh_measles_page: last outcome unchanged, last good 2026-11-29T21:53:24Z (0 h ago)
+- doh_newsroom: last outcome unchanged, last good 2026-11-29T21:53:29Z (0 h ago)
 - doh_release: one-time backfill, last good 2026-10-07T20:06:08Z
-- doh_school_imm_county: last outcome unchanged, last good 2026-11-28T21:50:19Z (0 h ago)
-- doh_school_imm_school: last outcome unchanged, last good 2026-11-28T21:50:24Z (0 h ago)
-- local_hd_lancaster: last outcome unchanged, last good 2026-11-28T21:51:16Z (0 h ago)
+- doh_school_imm_county: last outcome unchanged, last good 2026-11-29T21:53:39Z (0 h ago)
+- doh_school_imm_school: last outcome unchanged, last good 2026-11-29T21:53:44Z (0 h ago)
+- local_hd_lancaster: last outcome unchanged, last good 2026-11-29T21:54:42Z (0 h ago)
 - wayback_cdx: one-time backfill, last good 2026-10-07T11:56:00Z
 
 ## Implied counts
