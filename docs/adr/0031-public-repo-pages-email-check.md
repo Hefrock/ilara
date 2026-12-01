@@ -6,21 +6,24 @@ Status: **accepted** (owner, 2026-12-01). Follows the repo-pincer audit of 2026-
 
 The repository is public by design: it archives public health data, and the only thing
 withheld is the model's output, until G4 (I11). The audit found that HANDOFF and the progress
-log still described a private repository, and that 44 commits carry the owner's account email in
-their author metadata: the 17 merge commits of PRs #52 to #68 on main, made on github.com before
-the account's email privacy setting was on, and 27 older commits reachable only through the
-tags `data-2026-W41` to `data-2026-W43` (history before 2026-10-30). The full-history scan
-(`measles guard hygiene --history`) found them, but it was meant to run only at G5.
+log still described a private repository, and that 52 commits on main carry the owner's account
+email in their author metadata: the first commit ("Create README") and the merge commits of the
+pull requests merged on github.com (PRs #1 to #68), all made before the account's email privacy
+setting was on. The full-history scan (`measles guard hygiene --history`) finds them, but it was
+meant to run only at G5. (A first count of 44, with some reachable only through tags, came from
+a shallow clone and was wrong.)
 
 ## Decision
 
 1. **Existing commits stay as they are** and are recorded as a known exception (B13): their
    full SHAs are listed in `ingest/guards/metadata_exceptions.txt`, without any address.
-   History is not rewritten and the release tags are not moved. The owner turns on GitHub's
+   History is not rewritten. The owner turns on GitHub's
    "Keep my email addresses private" setting so that no new web merge carries the address (B19).
 2. **New commits are checked.** CI scans author and committer addresses of every pushed range
-   (`measles guard hygiene --commits BASE..HEAD`), and `make check` runs the full-history scan;
-   both skip only the listed exceptions. A merge made on github.com is checked by the CI run on
+   (`measles guard hygiene --commits BASE..HEAD`, the pull request's own head for pull requests),
+   and `make check` runs the full-history scan over branches and tags; both skip only the listed
+   exceptions. GitHub's `pull/N/merge` test merges are left out: GitHub makes them under the
+   pull request author's identity and they never land in the repository. A merge made on github.com is checked by the CI run on
    the push to main, after the fact: the check reports it, it cannot prevent it.
 3. **The public dashboard is published on GitHub Pages** by the weekly release workflow (job
    `pages`), from the `--public` build only, so forecast and watchlist panels stay out until G4.

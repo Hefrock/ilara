@@ -8,10 +8,9 @@ checked, with evidence, before the owner decides B11 (the irreversible flip).
 health data, and the only thing withheld is the model's output, until G4 (I11). What remains of
 G5 is this checklist and the decision to serve the dashboard with Pages. B13 now covers more
 than the first commit: pull requests merged on github.com before the account's email privacy
-setting was on carry the account's email in their author metadata (17 merge commits, PRs #52 to
-#68, plus 27 older commits reachable through the tags `data-2026-W41` to `W43`). The owner
-recorded them as a known exception (ADR 0031); they are listed by SHA in
-`ingest/guards/metadata_exceptions.txt`.
+setting was on carry the account's email in their author metadata (52 commits on main: the
+first commit and the merges of PRs #1 to #68). The owner recorded them as a known exception
+(ADR 0031); they are listed by SHA in `ingest/guards/metadata_exceptions.txt`.
 
 ## Checklist (HANDOFF section 5, G5)
 
