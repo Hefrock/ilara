@@ -77,16 +77,20 @@ def known_exceptions(path: Path = EXCEPTIONS_FILE) -> frozenset[str]:
 def scan_history_metadata(
     root: Path, rng: str | None = None, known: frozenset[str] | None = None
 ) -> list[str]:
-    """Author and committer addresses across history (``rng`` None: every ref, used at Gate
-    G5) or in one commit range (CI on each push). Known exceptions are skipped."""
+    """Author and committer addresses across history (``rng`` None: every branch and tag,
+    local or on ``origin``, used by ``make check`` and at Gate G5) or in one commit range (CI on
+    each push). GitHub's own pull-request refs are left out: ``pull/N/merge`` is a test merge
+    made under the pull request author's identity and never lands in the repository. Known
+    exceptions are skipped."""
     known = known_exceptions() if known is None else known
     out: list[str] = []
-    args = ["log", rng] if rng else ["log", "--all"]
-    for line in git(root, *args, "--format=%H %ae %ce").splitlines():
-        sha, *addrs = line.split()
+    args = ["log", rng] if rng else ["log", "--branches", "--tags", "--remotes=origin"]
+    for line in git(root, *args, "--source", "--format=%H\t%S\t%ae %ce").splitlines():
+        sha, ref, addrs = line.split("\t")
         if sha in known:
             continue
-        for a in addrs:
+        for a in addrs.split():
             if not ALLOWED_EMAIL.search(a):
-                out.append(f"{sha[:10]}: commit metadata address {a}")
+                via = f" (via {ref})" if ref else ""
+                out.append(f"{sha[:10]}{via}: commit metadata address {a}")
     return out
