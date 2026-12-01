@@ -150,3 +150,20 @@ def test_seed_manifest_may_only_grow(gitrepo: Path) -> None:
     m.write_text(json.dumps({"files": {"a.csv": {**a, "sha256": "changed"}}}))
     git(gitrepo, "commit", "-qam", "tamper")
     assert append_only.check_range(gitrepo, base)
+
+
+def test_commit_metadata_scan_skips_known_exceptions(gitrepo: Path) -> None:  # I10, B13
+    personal = "jane.doe" + "@" + "gmail.com"
+    base = git(gitrepo, "rev-parse", "HEAD").strip()
+    (gitrepo / "a.md").write_text("a\n")
+    git(gitrepo, "add", ".")
+    git(gitrepo, "-c", f"user.email={personal}", "commit", "-q", "-m", "web merge")
+    bad = git(gitrepo, "rev-parse", "HEAD").strip()
+    probs = hygiene.scan_history_metadata(gitrepo, f"{base}..HEAD", known=frozenset())
+    assert probs and all(p.startswith(bad[:10]) for p in probs)
+    assert hygiene.scan_history_metadata(gitrepo, f"{base}..HEAD", known=frozenset({bad})) == []
+    assert hygiene.scan_history_metadata(gitrepo, known=frozenset({bad})) == []  # every ref
+
+
+def test_real_history_has_only_known_metadata_exceptions() -> None:  # ADR 0017, B13
+    assert hygiene.scan_history_metadata(REPO) == []

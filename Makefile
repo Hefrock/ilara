@@ -26,7 +26,7 @@ calibration-check:
 
 guards:
 	$(RUN) measles guard boundary
-	$(RUN) measles guard hygiene
+	$(RUN) measles guard hygiene --history
 	$(RUN) measles guard outputs
 	$(RUN) measles guard size
 	$(RUN) measles verify

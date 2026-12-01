@@ -63,11 +63,29 @@ def scan_tracked(root: Path) -> list[str]:
     return scan_files(root, files)
 
 
-def scan_history_metadata(root: Path) -> list[str]:
-    """Author and committer addresses across history (used at Gate G5)."""
+EXCEPTIONS_FILE = Path(__file__).with_name("metadata_exceptions.txt")
+
+
+def known_exceptions(path: Path = EXCEPTIONS_FILE) -> frozenset[str]:
+    """Full SHAs of commits recorded as known metadata exceptions (ADR 0017, B13)."""
+    if not path.exists():
+        return frozenset()
+    lines = (ln.strip() for ln in path.read_text().splitlines())
+    return frozenset(ln for ln in lines if ln and not ln.startswith("#"))
+
+
+def scan_history_metadata(
+    root: Path, rng: str | None = None, known: frozenset[str] | None = None
+) -> list[str]:
+    """Author and committer addresses across history (``rng`` None: every ref, used at Gate
+    G5) or in one commit range (CI on each push). Known exceptions are skipped."""
+    known = known_exceptions() if known is None else known
     out: list[str] = []
-    for line in git(root, "log", "--all", "--format=%H %ae %ce").splitlines():
+    args = ["log", rng] if rng else ["log", "--all"]
+    for line in git(root, *args, "--format=%H %ae %ce").splitlines():
         sha, *addrs = line.split()
+        if sha in known:
+            continue
         for a in addrs:
             if not ALLOWED_EMAIL.search(a):
                 out.append(f"{sha[:10]}: commit metadata address {a}")

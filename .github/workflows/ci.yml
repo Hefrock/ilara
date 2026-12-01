@@ -56,6 +56,9 @@ jobs:
           fi
           echo "base=${before}" >> "$GITHUB_OUTPUT"
 
+      - name: Commit addresses (no personal email in new commits, I10)
+        run: uv run --frozen measles guard hygiene --commits "${{ steps.range.outputs.base }}..HEAD"
+
       - name: Path guard (bot commits touch only data/)
         run: uv run --frozen measles guard paths --range "${{ steps.range.outputs.base }}..HEAD"
 
