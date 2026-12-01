@@ -28,7 +28,8 @@ taught, is written up for students of outbreak epidemiology.
 Data capture, curation, weekly releases and the dashboard run now. The model was first fitted to
 real data on 28 October 2026, once ten county snapshots existed. Its forecasts are being scored
 each week from November; they will be shown only if they beat a simple baseline over eight
-weekly forecasts, which is no earlier than 30 December 2026.
+weekly forecasts, each scored against counts frozen two weeks after the week ends, so no
+earlier than mid-January 2027.
 
 How the data and model work: [`docs/methods.md`](docs/methods.md). Progress:
 [`docs/PROGRESS.md`](docs/PROGRESS.md). Build plan: [`docs/HANDOFF.md`](docs/HANDOFF.md).

@@ -42,7 +42,7 @@ Out of scope: individual-level inference, transmission-chain reconstruction, est
 | D06 | One monorepo with `data/` (data layer) and `project/` (project layer) folders. |
 | D07 | Observed data public. Forecasts and the watchlist map stay private until validated (Gate G4), then carry a "model output, not official guidance" label. |
 | D08 | Capture failures and anomalies open or update a GitHub issue; GitHub email notifies the owner. Every failure is also a `data_quality_flag`. |
-| D09 | GitHub Free plan: no Pages for private repos, limited Actions minutes. While private the dashboard is a CI artifact and local build; Pages starts at G5. |
+| D09 | GitHub Free plan: no Pages for private repos, limited Actions minutes. While private the dashboard is a CI artifact and local build; Pages starts at G5. *Note 2026-12-01 (owner): the repository is public by design, since it holds public health data; only model outputs are withheld, until G4. Pages and branch protection are therefore available; whether to turn them on is an owner decision (G5).* |
 | D10 | Attribution: personal GitHub identity only. No institutional affiliation text anywhere in the repository or commit metadata. README states: unofficial independent project. |
 | D11 | Build order: data layer first. Modelling that needs county time series waits for Gate G3. |
 | D12 | The owner runs the build locally in Claude Code using this package. |
@@ -172,17 +172,21 @@ Seed loading rules. The location of a seed file decides its store. Files under `
 
 | Command | Behaviour |
 |---|---|
-| `capture --source <id> \| --all-due [--dry-run]` | Fetch, save raw first, append `capture_log`, never parse. |
+| `capture --source <id> \| --all-due \| --backfill [--access http\|browser] [--dry-run] [--run-id <id>]` | Fetch, save raw first, append `capture_log`, never parse. `--backfill` fetches each document in `data/registry/backfill_urls.yml` once. |
+| `alerts --log-file <file> [--dry-run]` | Open, update or close the GitHub capture-alert issues for one run's capture log (writes to GitHub). |
 | `parse [--source <id>] [--since <date>]` | Raw to curated, offline, deterministic. |
 | `seed load` | Seed CSVs to curated, sensitivity, quarantine. |
 | `verify` | Recompute raw hashes; check every curated row's raw reference; check append-only rules. Exit non-zero on any mismatch. |
 | `rebuild` | Rebuild curated into a temp dir and diff against committed curated (logical rows). |
 | `quality` | Write `data/quality/quality_report.md` from data quality flags and checks. |
 | `release --week YYYY-Www` | Section WP4. |
-| `dashboard build [--public]` | Section WP5. `--public` omits all gated content. |
+| `dashboard build [--public] [--out <dir>]` | Section WP5. `--public` omits all gated content. |
+| `reference build [--vintage <year>] [--force]` | Build `data/reference/` from saved raw Census files. |
+| `references` | Print citation records and abstracts for the model's literature. |
+| `guard <paths\|append-only\|size\|hygiene\|boundary\|outputs> [--range\|--base/--head] [--bot] [--history]` | Repository guards (E18). `hygiene --history` also scans author and committer addresses across history (G5). |
 
 ### 4.5 Views (DuckDB over Parquet, defined in `ingest/access.py`)
-- `current(table)`: per natural key and `as_of_date`, the row with the greatest `fetched_at_utc`, then the highest `parser_version`.
+- `current(table)`: per natural key and `as_of_date`, the row with the greatest `fetched_at_utc`, then the highest `parser_version`. A seed row loaded with count definition `unknown` and later restated with a definition (same source and `seed_row`) gives way to the restatement; the original stays in the store (U17, 2026-12-01).
 - `ingest/access.py` also exposes `capture_status()` (latest capture outcome per source, read from `capture_log`) for the dashboard.
 - `as_known_at(table, T)`: `current` computed over only rows with `fetched_at_utc <= T`. The only source for validation replay (E11).
 
