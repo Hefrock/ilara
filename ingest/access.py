@@ -3,7 +3,8 @@
 - ``current(table)``: per natural key, the row with the greatest ``fetched_at_utc``, then
   the highest ``parser_version`` (E20), then the highest ``raw_sha256`` so that ties between
   documents are broken the same way every time. The quality engine flags such ties when the
-  documents disagree (``SOURCE_CONFLICT``).
+  documents disagree (``SOURCE_CONFLICT``). A seed row loaded with an unknown count definition
+  and later restated with one gives way to the restatement (``_restated``, U17).
 - ``as_known_at(table, T)``: ``current`` over rows with ``fetched_at_utc <= T`` only. The only
   source for validation replay (E11).
 - ``capture_status()``: latest capture per source (outcome, whether it was good and if not
@@ -61,7 +62,29 @@ def _latest(df: pl.DataFrame, table: str) -> pl.DataFrame:
         f"SELECT * FROM t QUALIFY row_number() OVER (PARTITION BY {part} ORDER BY {order}) = 1 "
         f"ORDER BY {part}"
     )
-    return conform(table, con.execute(sql).pl())
+    return _restated(conform(table, con.execute(sql).pl()))
+
+
+def _restated(df: pl.DataFrame) -> pl.DataFrame:
+    """A seed row first loaded with ``count_definition`` "unknown" and later restated with a
+    definition, from a captured document that states it, is the same figure: the restated row
+    replaces it in the current view (the original stays in the store, I2). Matched on source
+    and ``seed_row``; only a later restatement counts."""
+    need = {"count_definition", "seed_row", "source_id", "fetched_at_utc"}
+    if df.height == 0 or not need <= set(df.columns):
+        return df
+    known = (
+        df.filter((pl.col("count_definition") != "unknown") & pl.col("seed_row").is_not_null())
+        .group_by("source_id", "seed_row")
+        .agg(pl.col("fetched_at_utc").min().alias("_restated_at"))
+    )
+    if known.height == 0:
+        return df
+    out = df.join(known, on=["source_id", "seed_row"], how="left")
+    drop = (pl.col("count_definition") == "unknown") & (
+        pl.col("_restated_at") > pl.col("fetched_at_utc")
+    )
+    return out.filter(~drop.fill_null(False)).drop("_restated_at")
 
 
 def current(table: str, store: str = "curated", root: Path | None = None) -> pl.DataFrame:

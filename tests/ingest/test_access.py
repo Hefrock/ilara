@@ -141,3 +141,23 @@ def test_capture_days_follow_the_cover_rule(root: Path) -> None:  # HANDOFF 8.1
         date(2026, 10, 9): ("missed", 0, 1),
         date(2026, 10, 12): ("pending", 0, 0),  # Monday window still open at 19:00 UTC
     }
+
+
+def _seed(cum: int, fetched: datetime, definition: str, sha: str) -> pl.DataFrame:
+    return _rows(cum, fetched, d=date(2026, 8, 21), sha=sha).with_columns(
+        pl.lit("seed_statewide").alias("source_id"),
+        pl.lit("sw-003").alias("seed_row"),
+        pl.lit(definition).alias("count_definition"),
+    )
+
+
+def test_a_restated_seed_row_replaces_its_unknown_definition(root: Path) -> None:  # U17
+    first = datetime(2026, 10, 7, 3, tzinfo=UTC)
+    later = datetime(2026, 12, 1, 22, tzinfo=UTC)
+    _write(root, _seed(379, first, "unknown", "a" * 64))
+    _write(root, _seed(379, later, "since_april", "b" * 64))
+    cur = access.current("case_state", root=root)
+    assert cur["count_definition"].to_list() == ["since_april"]
+    assert access.all_rows("case_state", root=root).height == 2  # the original stays (I2)
+    before = access.as_known_at("case_state", datetime(2026, 11, 1, tzinfo=UTC), root=root)
+    assert before["count_definition"].to_list() == ["unknown"]  # not known before it was seeded
