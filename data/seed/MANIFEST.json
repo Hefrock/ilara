@@ -11,6 +11,10 @@
     "statewide_backfill.csv": {
       "seeded_utc": "2026-10-07T03:44:34Z",
       "sha256": "d42bd061ee8f15c48de313f43917a6942b1f4c7fd4472dad4bdd43fde4708cec"
+    },
+    "statewide_definitions_2026-12-01.csv": {
+      "seeded_utc": "2026-12-01T22:12:51Z",
+      "sha256": "6767f9e1321d0d8b52ec7a32b16c7dd96a4de304f303e59c2f77acdae08c865b"
     }
   }
 }

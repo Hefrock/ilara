@@ -91,3 +91,9 @@ documents:
   - source_id: doh_release
     url: https://www.pa.gov/agencies/health/newsroom/pa-department-of-health-confirms-fifth-measles-associated-death
     purpose: death 5 (archived 2026-09-30)
+  # Wayback Machine capture index for the DOH 2026 health alert folder (U14, 2026-12-01). The
+  # alert index page lists its PDFs only in the browser, so this finds the HAN 822 PDF's URL;
+  # the PDF itself is then fetched from pa.gov, not from the archive.
+  - source_id: wayback_cdx
+    url: https://web.archive.org/cdx/search/cdx?url=pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/2026%2520HAN/*&output=json&fl=timestamp,original,statuscode,digest&filter=statuscode:200&collapse=urlkey&limit=500
+    purpose: U14 (HAN 822 PDF URL, ev-002)
