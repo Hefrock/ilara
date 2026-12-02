@@ -1,0 +1,22 @@
+{
+  "bytes": 2894,
+  "capture_key": "https://web.archive.org/cdx/search/cdx?url=pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/2026%2520HAN/*&output=json&fl=timestamp,original,statuscode,digest&filter=statuscode:200&collapse=urlkey&limit=500",
+  "compression": null,
+  "content_hash": "a8703bc4cffec4e273af704e13602d832d7cf3e07fc3b2c1fb766797c0fc3eb0",
+  "ext": "json",
+  "extra": {
+    "capture_id": "gh-46882552315-1:17:wayback_cdx",
+    "final_url": "https://web.archive.org/cdx/search/cdx?url=pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/2026%2520HAN/*&output=json&fl=timestamp,original,statuscode,digest&filter=statuscode:200&collapse=urlkey&limit=500",
+    "purpose": "U14 (HAN 822 PDF URL, ev-002)"
+  },
+  "fetched_at_et": "2026-12-02T07:36:34-05:00",
+  "fetched_at_utc": "2026-12-02T12:36:34Z",
+  "http_status": 200,
+  "normaliser": "json:1",
+  "parser_hint": "wayback_cdx",
+  "raw_path": "data/raw/wayback_cdx/2026/20261202T123634Z_ac247c7657fe.json",
+  "sha256": "ac247c7657feb068480309412146b2c2f06dc82919f4fadc8553a0b6b009468b",
+  "source_id": "wayback_cdx",
+  "stored_sha256": "ac247c7657feb068480309412146b2c2f06dc82919f4fadc8553a0b6b009468b",
+  "url": "https://web.archive.org/cdx/search/cdx?url=pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/2026%2520HAN/*&output=json&fl=timestamp,original,statuscode,digest&filter=statuscode:200&collapse=urlkey&limit=500"
+}

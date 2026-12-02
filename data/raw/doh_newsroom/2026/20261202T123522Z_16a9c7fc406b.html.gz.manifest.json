@@ -1,0 +1,21 @@
+{
+  "bytes": 711955,
+  "capture_key": null,
+  "compression": "gzip",
+  "content_hash": "1c7026d043d262ac4b1021610b6abfcccd15d8f3d22817e8dd3b069e206aea75",
+  "ext": "html",
+  "extra": {
+    "capture_id": "gh-46882552315-1:02:doh_newsroom",
+    "content_type": "text/html;charset=utf-8"
+  },
+  "fetched_at_et": "2026-12-02T07:35:22-05:00",
+  "fetched_at_utc": "2026-12-02T12:35:22Z",
+  "http_status": 200,
+  "normaliser": "generic_text:1",
+  "parser_hint": "doh_newsroom",
+  "raw_path": "data/raw/doh_newsroom/2026/20261202T123522Z_16a9c7fc406b.html.gz",
+  "sha256": "16a9c7fc406b21843e1215dd17b7a8ab409b857efd63f44a3a851b4983e5490f",
+  "source_id": "doh_newsroom",
+  "stored_sha256": "8e8c2edda35329ef82081bc35928063635b9e0a302fde31b8792b74c03723e0d",
+  "url": "https://www.pa.gov/agencies/health/newsroom"
+}
