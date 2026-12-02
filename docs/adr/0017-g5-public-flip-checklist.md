@@ -4,6 +4,14 @@ Status: open checklist (owner, 2026-10-23: "add the Lancaster key note to the G5
 HANDOFF section 5 places the G5 checklist in `docs/adr/`; this is it. Every item must be
 checked, with evidence, before the owner decides B11 (the irreversible flip).
 
+**Note 2026-12-01 (owner).** The repository is already public, by design: it archives public
+health data, and the only thing withheld is the model's output, until G4 (I11). What remains of
+G5 is this checklist and the decision to serve the dashboard with Pages. B13 now covers more
+than the first commit: pull requests merged on github.com before the account's email privacy
+setting was on carry the account's email in their author metadata (52 commits on main: the
+first commit and the merges of PRs #1 to #68). The owner recorded them as a known exception
+(ADR 0031); they are listed by SHA in `ingest/guards/metadata_exceptions.txt`.
+
 ## Checklist (HANDOFF section 5, G5)
 
 - [ ] Four consecutive weeks clean (G2 sustained). Evidence: G2 tracker in

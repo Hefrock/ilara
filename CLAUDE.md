@@ -13,12 +13,12 @@ Unofficial, independent project: a provenance-first data repository and county-l
 - I7 Be polite to servers. Descriptive user agent that names the repository URL (never a personal email), at most 1 request per 5 seconds per host, respect robots.txt and site terms. One navigation per browser capture. If a request is blocked, challenged or disallowed: stop, record outcome `blocked`, raise an alert, and do not work around it.
 - I8 Layer boundaries. Capture does not parse. Parse does not fetch. Code under `project/` reads only `data/curated/` and `data/reference/` through the data-access module (`ingest/access.py`, which also exposes capture status), never `data/raw/`. The capture bot commits only under `data/`.
 - I9 Determinism. Pinned dependencies (`uv.lock`), seeded randomness, every model run writes a manifest (git SHA, data release tag, seeds, parameters).
-- I10 Publication hygiene. Assume every committed byte becomes public, including history. Never commit: personal email addresses, institutional affiliation text, secrets or tokens, full article text, any case-level or line-list data, or model outputs before Gate G4 (`project/outputs/` is gitignored). Commit identity is the GitHub noreply address.
+- I10 Publication hygiene. Assume every committed byte becomes public, including history. Never commit: personal email addresses, institutional affiliation text, secrets or tokens, full article text, any case-level or line-list data, or model outputs before Gate G4 (`project/outputs/` is gitignored). Commit identity is a noreply address: the owner's GitHub noreply address, or `Claude <noreply@anthropic.com>` for Claude Code sessions. Merges made on github.com use the account email unless GitHub's "Keep my email addresses private" setting is on.
 - I11 Observed and modelled are always labelled and styled differently. Forecasts and the watchlist map are withheld from public output until `data/validation_gate.json` records a pass.
 
 ## Commands
 
-`uv sync` install. `make check` lint, type check, tests (offline). `make verify` recompute raw hashes and check every curated row's raw reference. `make rebuild` regenerate curated from raw plus seed. `make dashboard` build the static site. CLI: `uv run measles <capture|parse|seed|verify|rebuild|quality|release|dashboard>` (HANDOFF.md section 4.4).
+`uv sync --all-extras` install (the `geo` extra is needed for reference and map code). `make check` lint, type check, tests (offline). `make verify` recompute raw hashes and check every curated row's raw reference. `make rebuild` regenerate curated from raw plus seed. `make dashboard` build the static site. CLI: `uv run measles <capture|alerts|parse|seed|reference|references|verify|rebuild|quality|release|dashboard|guard>` (HANDOFF.md section 4.4).
 
 ## Conventions
 

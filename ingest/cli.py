@@ -144,6 +144,8 @@ def cmd_guard(a: argparse.Namespace) -> int:
         problems = hygiene.scan_tracked(root)
         if a.history:
             problems += hygiene.scan_history_metadata(root)
+        elif a.commits:
+            problems += hygiene.scan_history_metadata(root, a.commits)
         return _report(problems, "hygiene: OK")
     if a.name == "boundary":
         from ingest.guards import boundary
@@ -316,6 +318,9 @@ def build_parser() -> argparse.ArgumentParser:
     gd.add_argument("--base", default="HEAD~1")
     gd.add_argument("--head", default="HEAD")
     gd.add_argument("--history", action="store_true", help="also scan commit metadata")
+    gd.add_argument(
+        "--commits", default=None, help="hygiene: also scan commit metadata in this range"
+    )
     gd.set_defaults(func=cmd_guard)
     return p
 
