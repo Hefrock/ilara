@@ -49,8 +49,9 @@ BLUE_SEQ = [
     "#0d366b",
 ]
 SERIES_LIGHT, SERIES_DARK = "#2a78d6", "#3987e5"
-MUTED = "#898781"
-NO_DATA = "#e1e0d9"
+MUTED = "#5d6878"
+FONT = "ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif"
+NO_DATA = "#e4e7ec"
 TARGET = 95.0  # kindergarten MMR coverage target, percent
 DEFAULT_COUNTY = "42071"  # Lancaster: the outbreak's centre, shown first in the strip plot
 
@@ -703,8 +704,8 @@ def _layout(fig: go.Figure, height: int) -> None:
         margin={"l": 48, "r": 16, "t": 8, "b": 40},
         paper_bgcolor="rgba(0,0,0,0)",
         plot_bgcolor="rgba(0,0,0,0)",
-        font={"family": "system-ui, -apple-system, Segoe UI, sans-serif", "size": 13},
-        hoverlabel={"font": {"family": "system-ui, -apple-system, Segoe UI, sans-serif"}},
+        font={"family": FONT, "size": 13},
+        hoverlabel={"font": {"family": FONT}},
     )
 
 
@@ -869,8 +870,8 @@ def _choropleth(
                     "xanchor": "left",
                     "showactive": True,
                     # Fixed light chips in both modes so the active state stays legible.
-                    "bgcolor": "#f0efec",
-                    "bordercolor": "#c3c2b7",
+                    "bgcolor": "#eef2f7",
+                    "bordercolor": "#c9d2de",
                     "font": {"color": "#0b0b0b"},
                     "buttons": buttons,
                 }
@@ -1456,6 +1457,26 @@ dashboard (not stated as zero).</p>
     return Page(body, data, csv)
 
 
+def headline_summary(tiles: pl.DataFrame | None) -> dict[str, object] | None:
+    """The headline count for the README badge (shields.io reads ``badge``), with its
+    provenance. None when the dashboard has no statewide total to show."""
+    if tiles is None or tiles.is_empty() or "key" not in tiles.columns:
+        return None
+    row = tiles.filter(pl.col("key") == "cum_cases")
+    if row.is_empty():
+        return None
+    r = row.row(0, named=True)
+    return {
+        "badge": f"{int(r['value']):,} confirmed · as of {r['as_of_date']}",
+        "confirmed_cases": int(r["value"]),
+        "count_definition": r["count_definition"],
+        "as_of_date": str(r["as_of_date"]),
+        "source_id": r["source_id"],
+        "source_tier": r["source_tier"],
+        "raw_sha256": r["raw_sha256"],
+    }
+
+
 def write_site(
     out: Path, root: Path | None = None, now: datetime | None = None, public: bool = False
 ) -> Path:
@@ -1469,6 +1490,9 @@ def write_site(
         js.write_text(get_plotlyjs())
     for name, df in page.csv.items():
         df.write_csv(out / "data" / f"{name}.csv")
+    summary = headline_summary(page.csv.get("tiles"))
+    if summary:
+        (out / "data" / "summary.json").write_text(json.dumps(summary, indent=1) + "\n")
     (out / "index.html").write_text(page.html)
     return out / "index.html"
 
@@ -1478,55 +1502,78 @@ PAGE = """<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pennsylvania measles data</title>
 <style>
-:root {{ color-scheme: light; --surface:#fcfcfb; --plane:#f9f9f7; --ink:#0b0b0b;
-  --ink2:#52514e; --muted:#898781; --grid:#e1e0d9; --border:rgba(11,11,11,0.10);
-  --accent:#2a78d6; --warn-bg:#fff4dc; }}
+/* Design (owner, 2026-12-03): soft cards, one accent, an 8px spacing scale, WCAG AA text. */
+:root {{ color-scheme: light; --surface:#ffffff; --plane:#f3f5f8; --tile:#f6f8fb;
+  --ink:#101828; --ink2:#475467; --muted:#667085; --grid:#e4e7ec;
+  --border:rgba(16,24,40,0.09); --accent:#2563eb; --accent-soft:#e8effd; --warn-bg:#fff4dc;
+  --shadow:0 1px 2px rgba(16,24,40,.04), 0 6px 16px rgba(16,24,40,.05); }}
 @media (prefers-color-scheme: dark) {{ :root:not([data-theme="light"]) {{ color-scheme: dark;
-  --surface:#1a1a19; --plane:#0d0d0d; --ink:#ffffff; --ink2:#c3c2b7; --muted:#898781;
-  --grid:#2c2c2a; --border:rgba(255,255,255,0.10); --accent:#3987e5; --warn-bg:#3a2e12; }} }}
-:root[data-theme="dark"] {{ color-scheme: dark; --surface:#1a1a19; --plane:#0d0d0d;
-  --ink:#ffffff; --ink2:#c3c2b7; --grid:#2c2c2a; --border:rgba(255,255,255,0.10);
-  --accent:#3987e5; --warn-bg:#3a2e12; }}
+  --surface:#161b22; --plane:#0d1117; --tile:#1c232c; --ink:#f0f3f6; --ink2:#c2cad4;
+  --muted:#9aa5b1; --grid:#2a313b; --border:rgba(255,255,255,0.10); --accent:#5b9cf5;
+  --accent-soft:#1d2b40; --warn-bg:#3a2e12; --shadow:none; }} }}
+:root[data-theme="dark"] {{ color-scheme: dark; --surface:#161b22; --plane:#0d1117;
+  --tile:#1c232c; --ink:#f0f3f6; --ink2:#c2cad4; --muted:#9aa5b1; --grid:#2a313b;
+  --border:rgba(255,255,255,0.10); --accent:#5b9cf5; --accent-soft:#1d2b40;
+  --warn-bg:#3a2e12; --shadow:none; }}
 * {{ box-sizing: border-box; }}
 body {{ margin:0; background:var(--plane); color:var(--ink);
-  font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }}
+  font: 15px/1.55 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }}
 header, main, footer {{ max-width: 1120px; margin: 0 auto; padding: 0 16px; }}
-header {{ padding-top: 20px; }}
-h1 {{ font-size: 1.5rem; margin: 0 0 4px; }}
-h2 {{ font-size: 1.1rem; margin: 0 0 8px; }}
-.notice {{ color: var(--ink2); font-size: .9rem; margin: 0 0 12px; }}
-nav {{ position: sticky; top: 0; background: var(--plane); padding: 8px 0;
-  border-bottom: 1px solid var(--border); z-index: 5; display: flex; gap: 16px;
-  flex-wrap: wrap; font-size: .9rem; }}
-nav a {{ color: var(--ink2); }}
-section {{ background: var(--surface); border: 1px solid var(--border); border-radius: 8px;
-  padding: 16px; margin: 16px 0; }}
+header {{ padding-top: 32px; }}
+h1 {{ font-size: 2rem; line-height: 1.2; letter-spacing: -0.02em; font-weight: 700;
+  margin: 0 0 8px; }}
+h2 {{ font-size: 1.2rem; letter-spacing: -0.01em; margin: 0 0 8px; }}
+h3 {{ letter-spacing: -0.005em; }}
+a {{ color: var(--accent); text-underline-offset: 2px; }}
+:focus-visible {{ outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }}
+.notice {{ color: var(--ink2); font-size: .9rem; margin: 0 0 16px; max-width: 72ch; }}
+nav {{ position: sticky; top: 0; z-index: 5; display: flex; gap: 8px; flex-wrap: wrap;
+  padding: 8px 0; font-size: .9rem; background: var(--plane); }}
+@supports (backdrop-filter: blur(8px)) {{
+  nav {{ background: color-mix(in srgb, var(--plane) 88%, transparent);
+    backdrop-filter: blur(8px); }} }}
+nav a {{ color: var(--ink2); text-decoration: none; padding: 4px 12px; border-radius: 999px;
+  background: var(--surface); border: 1px solid var(--border); }}
+nav a:hover {{ background: var(--accent-soft); color: var(--accent); }}
+section {{ background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+  box-shadow: var(--shadow); padding: 24px; margin: 16px 0; }}
 .tiles {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 12px; }}
-.tile {{ border: 1px solid var(--border); border-radius: 8px; padding: 12px; }}
+  gap: 16px; }}
+.tile {{ position: relative; background: var(--tile); border-radius: 12px;
+  padding: 16px 16px 16px 20px; }}
+.tile::before {{ content: ""; position: absolute; left: 0; top: 16px; bottom: 16px;
+  width: 4px; border-radius: 4px; background: var(--accent); }}
 .tile-label {{ color: var(--ink2); font-size: .85rem; }}
-.tile-value {{ font-size: 2rem; font-weight: 600; }}
+.tile-value {{ font-size: 2.4rem; line-height: 1.15; font-weight: 700; letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums; margin: 4px 0; }}
 .tile-sub {{ color: var(--muted); font-size: .8rem; }}
-.floor {{ color: var(--ink2); font-size: .85rem; margin-top: 8px; }}
+.floor {{ color: var(--ink2); font-size: .85rem; margin-top: 16px; }}
 .status {{ font-size: .9rem; color: var(--ink2); margin-top: 8px; }}
-.banner {{ background: var(--warn-bg); border: 1px solid var(--border); border-radius: 6px;
+.banner {{ background: var(--warn-bg); border: 1px solid var(--border); border-radius: 8px;
   padding: 8px 12px; margin: 8px 0; }}
 .map-wrap {{ display: grid; grid-template-columns: minmax(0, 3fr) minmax(180px, 1fr);
-  gap: 16px; }}
-@media (max-width: 720px) {{ .map-wrap {{ grid-template-columns: 1fr; }} }}
+  gap: 24px; }}
+@media (max-width: 720px) {{ .map-wrap {{ grid-template-columns: 1fr; }}
+  section {{ padding: 16px; border-radius: 12px; }} h1 {{ font-size: 1.6rem; }}
+  .tile-value {{ font-size: 1.8rem; }}
+  .tiles {{ grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }}
+  .tile {{ padding: 12px 12px 12px 16px; }} .tile::before {{ top: 12px; bottom: 12px; }}
+  nav {{ flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }}
+  nav a {{ white-space: nowrap; }} }}
 .top5 {{ list-style: none; padding: 0; margin: 0; }}
-.top5 li {{ display: flex; justify-content: space-between; padding: 6px 0;
+.top5 li {{ display: flex; justify-content: space-between; padding: 8px 0;
   border-bottom: 1px solid var(--border); }}
 .num {{ font-variant-numeric: tabular-nums; }}
 .muted {{ color: var(--muted); }}
 .tableview {{ margin-top: 8px; font-size: .9rem; }}
+.tableview summary {{ cursor: pointer; color: var(--ink2); }}
 .tablewrap {{ max-width: 100%; overflow-x: auto; }}
 #trust li {{ overflow-wrap: anywhere; }}
 .timeline {{ list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }}
-.timeline li {{ border: 1px solid var(--border); border-radius: 6px; padding: 4px 8px;
-  font-size: .85rem; display: flex; gap: 8px; }}
-.day-missed {{ background: var(--warn-bg); }}
-.flags > li {{ margin-bottom: 6px; }}
+.timeline li {{ border: 1px solid var(--border); border-radius: 8px; padding: 4px 8px;
+  font-size: .85rem; display: flex; gap: 8px; background: var(--tile); }}
+.day-missed {{ background: var(--warn-bg) !important; }}
+.flags > li {{ margin-bottom: 8px; }}
 .kbd-chart:focus {{ outline: 2px solid var(--accent); outline-offset: 2px; }}
 .sr-only {{ position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
   overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }}
@@ -1535,10 +1582,16 @@ section, .map-wrap > div {{ min-width: 0; }}
 .tableview th, .tableview td {{ text-align: left; padding: 4px 8px;
   border-bottom: 1px solid var(--border); font-variant-numeric: tabular-nums; }}
 .tableview caption {{ text-align: left; color: var(--ink2); padding: 4px 0; }}
-.dl {{ font-size: .85rem; }}
+.dl {{ display: inline-block; font-size: .85rem; text-decoration: none; color: var(--accent);
+  background: var(--accent-soft); border-radius: 999px; padding: 2px 12px; margin: 8px 0; }}
+.dl::before {{ content: "\\2193\\00a0"; }}
+.dl:hover {{ text-decoration: underline; }}
 .notes {{ color: var(--ink2); font-size: .85rem; padding-left: 18px; }}
-#strip-county {{ font: inherit; max-width: 100%; }}
-footer {{ color: var(--muted); font-size: .8rem; padding-bottom: 24px; }}
+#strip-county {{ font: inherit; max-width: 100%; padding: 4px 8px; border-radius: 8px;
+  border: 1px solid var(--border); background: var(--surface); color: var(--ink); }}
+footer {{ color: var(--muted); font-size: .8rem; padding-bottom: 32px; }}
+@media (prefers-reduced-motion: reduce) {{ * {{ scroll-behavior: auto !important; }}
+  nav {{ backdrop-filter: none; }} }}
 .js-plotly-plot, .plot-container {{ max-width: 100%; }}
 </style>
 <script src="plotly.min.js"></script>
@@ -1556,7 +1609,9 @@ reported cases are those known to and published by the Pennsylvania Department o
 <section id="summary" aria-label="Summary">
 {stale}
 <div class="tiles">{tiles}</div>
-<p class="floor">Forecasts are withheld until validated. Reported counts are a floor.</p>
+<p class="floor">Forecasts are withheld until validated. Reported counts are a floor.
+"New cases, last 7 days" is the Department of Health's own figure; it can differ by a few
+cases from the change in the statewide total over the same week, because reports are revised.</p>
 <p class="status">DOH last refreshed the figures: {refreshed}. Last dashboard capture: {last_good}.
 Next expected update: {next_update}.</p>
 </section>
@@ -1645,7 +1700,8 @@ releases; population and boundaries: US Census Bureau.</footer>
     var s = getComputedStyle(document.documentElement);
     return {{ ink: s.getPropertyValue('--ink').trim(), grid: s.getPropertyValue('--grid').trim(),
              accent: s.getPropertyValue('--accent').trim(),
-             surface: s.getPropertyValue('--surface').trim() }};
+             surface: s.getPropertyValue('--surface').trim(),
+             muted: s.getPropertyValue('--muted').trim() }};
   }}
   function apply() {{
     if (!window.Plotly) return;
@@ -1655,6 +1711,11 @@ releases; population and boundaries: US Census Bureau.</footer>
       var el = document.getElementById(id);
       if (!el || !el.data) return;
       Plotly.relayout(el, {{ 'font.color': c.ink, 'yaxis.gridcolor': c.grid }});
+      var notes = {{}};
+      ((el.layout && el.layout.annotations) || []).forEach(function (_, i) {{
+        notes['annotations[' + i + '].font.color'] = c.muted;
+      }});
+      if (Object.keys(notes).length) Plotly.relayout(el, notes);
       if (id === 'chart-statewide') {{
         Plotly.restyle(el, {{ 'line.color': c.accent, 'marker.color': c.accent }}, [0]);
       }} else if (id === 'chart-months' || id === 'chart-ages') {{
