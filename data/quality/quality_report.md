@@ -1,6 +1,6 @@
 # Data quality report
 
-Generated 2026-12-03T20:33:13Z by `measles quality` (engine 1.0.0). Latest dashboard data as of 2026-12-02 (DOH refreshed the report 2026-12-02T18:58:52Z). Regenerated on every capture run; flags are the durable record (`data_quality_flag`).
+Generated 2026-12-03T20:48:30Z by `measles quality` (engine 1.0.0). Latest dashboard data as of 2026-12-02 (DOH refreshed the report 2026-12-02T18:58:52Z). Regenerated on every capture run; flags are the durable record (`data_quality_flag`).
 
 Reported counts are a floor. Conflicts below are shown, not resolved (I5). Rows from the sensitivity store (news-derived, secondary) are labelled with their tier and are never used in default views.
 
@@ -39,7 +39,7 @@ Reported counts are a floor. Conflicts below are shown, not resolved (I5). Rows 
 - census_commuting_index: last outcome changed, last good 2026-12-03T16:46:55Z (4 h ago)
 - census_popest_agesex: last outcome unchanged, last good 2026-12-03T16:46:43Z (4 h ago)
 - census_popest_totals: last outcome unchanged, last good 2026-12-03T16:46:38Z (4 h ago)
-- doh_dashboard: last outcome changed, last good 2026-12-03T20:33:11Z (0 h ago)
+- doh_dashboard: last outcome changed, last good 2026-12-03T20:48:27Z (0 h ago)
 - doh_han_index: last outcome unchanged, last good 2026-12-03T16:46:23Z (4 h ago)
 - doh_han_pdf: one-time backfill, last good 2026-12-03T16:47:36Z
 - doh_measles_page: last outcome unchanged, last good 2026-12-03T16:46:13Z (4 h ago)
@@ -96,7 +96,7 @@ Reported counts are a floor. Conflicts below are shown, not resolved (I5). Rows 
 
 ## Source conflicts
 
-- curated case_state 2026-08-25|doh_release|calendar_year: cum_cases 393, counties_with_cases 29 (ccf7dcb81392); cum_cases 393, counties_with_cases 28 (ab7b6de37998)
+- curated case_state 2026-08-25|doh_release|calendar_year: cum_cases 393, counties_with_cases 28 (ab7b6de37998); cum_cases 393, counties_with_cases 29 (ccf7dcb81392)
 
 ## Non-monotonic series
 
@@ -127,7 +127,7 @@ Reported counts are a floor. Conflicts below are shown, not resolved (I5). Rows 
 - curated doh_dashboard 2026-11-23 (calendar_year): 67 county rows sum to 1638; curated doh_dashboard:4d897015d2a6 (T1) total 1638 (consistent)
 - curated doh_dashboard 2026-11-25 (calendar_year): 67 county rows sum to 1679; curated doh_dashboard:c305cf31527a (T1) total 1679 (consistent)
 - curated doh_dashboard 2026-11-30 (calendar_year): 67 county rows sum to 1707; curated doh_dashboard:a78d672c0fb7 (T1) total 1707 (consistent)
-- curated doh_dashboard 2026-12-02 (calendar_year): 67 county rows sum to 1771; curated doh_dashboard:4132e19fcf0f (T1) total 1771 (consistent)
+- curated doh_dashboard 2026-12-02 (calendar_year): 67 county rows sum to 1771; curated doh_dashboard:5a3e90c91a51 (T1) total 1771 (consistent)
 - sensitivity seed_t3_county 2026-08-25 (unknown): 2 county rows sum to 214; sensitivity seed_statewide:sw-m06 (T3-derived) total 393 [compared, cross-source, not flagged]
 - sensitivity seed_t3_county 2026-09-17 (unknown): 9 county rows sum to 629; sensitivity seed_statewide:sw-m07 (T3-derived) total 767 [compared, cross-source, not flagged]
 - sensitivity seed_t3_county 2026-09-21 (unknown): 3 county rows sum to 514; sensitivity seed_statewide:sw-007 (T3-derived) total 792 [compared, cross-source, not flagged]
