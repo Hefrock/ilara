@@ -1,5 +1,15 @@
 # Ilara: Pennsylvania measles data archive
 
+<p align="center">
+  <a href="https://hefrock.github.io/ilara/"><img alt="Live dashboard: confirmed measles cases in Pennsylvania, 2026, with the date of the figure" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhefrock.github.io%2Filara%2Fdata%2Fsummary.json&query=%24.badge&label=PA%20measles%202026&color=2563eb&style=for-the-badge&cacheSeconds=3600"></a>
+  <a href="https://hefrock.github.io/ilara/"><img alt="Dashboard deployment status" src="https://img.shields.io/github/deployments/Hefrock/ilara/github-pages?label=dashboard&style=for-the-badge"></a>
+</p>
+
+<h3 align="center"><a href="https://hefrock.github.io/ilara/">Open the live dashboard →</a></h3>
+
+<p align="center">Reported cases statewide and by county, who is affected, vaccination coverage, and how
+each figure was captured. The badge reads the dashboard's own headline figure.</p>
+
 An unofficial, provenance-first archive and county-level model of the 2026 Pennsylvania measles
 outbreak.
 
@@ -7,9 +17,8 @@ outbreak.
 > affiliated with or endorsed by any health department or agency. For official information see the
 > Pennsylvania Department of Health.
 
-**Dashboard: <https://hefrock.github.io/ilara/>** — reported cases statewide and by county, who is
-affected, vaccination coverage, and how each figure was captured. It is rebuilt with each weekly
-data release (Mondays), so it can be a few days behind the Department of Health's own dashboard.
+The dashboard is rebuilt with each weekly data release (Mondays), so it can be a few days behind
+the Department of Health's own dashboard.
 
 ## What it does
 

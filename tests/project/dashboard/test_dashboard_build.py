@@ -524,3 +524,17 @@ def test_snapshot_without_some_charts_still_builds(
     monkeypatch.setattr(build, "demographics", lambda _root: {**demo, "months": [], "ages": []})
     build.write_site(tmp_path / "site", site_root, NOW)
     assert pl.read_csv(tmp_path / "site/data/demographics.csv").height == 0
+
+
+def test_summary_json_for_readme_badge(site_root: Path, tmp_path: Path) -> None:
+    import json
+
+    build.write_site(tmp_path / "site", site_root, NOW, public=True)
+    summary = json.loads((tmp_path / "site" / "data" / "summary.json").read_text())
+    tiles = (tmp_path / "site" / "data" / "tiles.csv").read_text().splitlines()
+    cum = next(line for line in tiles if ",cum_cases," in line)
+    # The badge repeats the dashboard's own headline figure, with its provenance.
+    assert str(summary["confirmed_cases"]) == cum.rsplit(",", 1)[1]
+    assert summary["raw_sha256"] in cum and summary["as_of_date"] in cum
+    assert summary["badge"].startswith(f"{summary['confirmed_cases']:,} confirmed")
+    assert build.headline_summary(None) is None

@@ -1456,6 +1456,26 @@ dashboard (not stated as zero).</p>
     return Page(body, data, csv)
 
 
+def headline_summary(tiles: pl.DataFrame | None) -> dict[str, object] | None:
+    """The headline count for the README badge (shields.io reads ``badge``), with its
+    provenance. None when the dashboard has no statewide total to show."""
+    if tiles is None or tiles.is_empty() or "key" not in tiles.columns:
+        return None
+    row = tiles.filter(pl.col("key") == "cum_cases")
+    if row.is_empty():
+        return None
+    r = row.row(0, named=True)
+    return {
+        "badge": f"{int(r['value']):,} confirmed · as of {r['as_of_date']}",
+        "confirmed_cases": int(r["value"]),
+        "count_definition": r["count_definition"],
+        "as_of_date": str(r["as_of_date"]),
+        "source_id": r["source_id"],
+        "source_tier": r["source_tier"],
+        "raw_sha256": r["raw_sha256"],
+    }
+
+
 def write_site(
     out: Path, root: Path | None = None, now: datetime | None = None, public: bool = False
 ) -> Path:
@@ -1469,6 +1489,9 @@ def write_site(
         js.write_text(get_plotlyjs())
     for name, df in page.csv.items():
         df.write_csv(out / "data" / f"{name}.csv")
+    summary = headline_summary(page.csv.get("tiles"))
+    if summary:
+        (out / "data" / "summary.json").write_text(json.dumps(summary, indent=1) + "\n")
     (out / "index.html").write_text(page.html)
     return out / "index.html"
 
