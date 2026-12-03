@@ -1556,7 +1556,9 @@ reported cases are those known to and published by the Pennsylvania Department o
 <section id="summary" aria-label="Summary">
 {stale}
 <div class="tiles">{tiles}</div>
-<p class="floor">Forecasts are withheld until validated. Reported counts are a floor.</p>
+<p class="floor">Forecasts are withheld until validated. Reported counts are a floor.
+"New cases, last 7 days" is the Department of Health's own figure; it can differ by a few
+cases from the change in the statewide total over the same week, because reports are revised.</p>
 <p class="status">DOH last refreshed the figures: {refreshed}. Last dashboard capture: {last_good}.
 Next expected update: {next_update}.</p>
 </section>
