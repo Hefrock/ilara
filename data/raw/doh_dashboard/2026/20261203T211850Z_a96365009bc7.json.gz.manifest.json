@@ -1,0 +1,23 @@
+{
+  "bytes": 1006160,
+  "capture_key": "responses",
+  "compression": "gzip",
+  "content_hash": "9e32f36e2ef18db522359289ebe11e366af4f13a3d130cc5521b624eff0112d1",
+  "ext": "json",
+  "extra": {
+    "capture_id": "gh-47203998049-1:01:doh_dashboard",
+    "final_url": "https://app.powerbigov.us/view?r=eyJrIjoiMjRlZmUwMzEtNDQ3Yi00YmUyLWE1ODYtZGJiZjZjMmQ4M2Q4IiwidCI6IjQxOGUyODQxLTAxMjgtNGRkNS05YjZjLTQ3ZmM1YTlhMWJkZSJ9",
+    "views_ok": 10,
+    "views_total": 10
+  },
+  "fetched_at_et": "2026-12-03T16:18:50-05:00",
+  "fetched_at_utc": "2026-12-03T21:18:50Z",
+  "http_status": 200,
+  "normaliser": "json:1",
+  "parser_hint": "doh_dashboard",
+  "raw_path": "data/raw/doh_dashboard/2026/20261203T211850Z_a96365009bc7.json.gz",
+  "sha256": "a96365009bc722bd1b6b3b46f7bd24f0f397a89731d52c74ed2a0a24eb976815",
+  "source_id": "doh_dashboard",
+  "stored_sha256": "3f98f45dfc1d9155e84a87c87c7ba44f04234c641026c5d1b44d622874a8d3a1",
+  "url": "https://app.powerbigov.us/view?r=eyJrIjoiMjRlZmUwMzEtNDQ3Yi00YmUyLWE1ODYtZGJiZjZjMmQ4M2Q4IiwidCI6IjQxOGUyODQxLTAxMjgtNGRkNS05YjZjLTQ3ZmM1YTlhMWJkZSJ9"
+}
