@@ -97,3 +97,11 @@ documents:
   - source_id: wayback_cdx
     url: https://web.archive.org/cdx/search/cdx?url=pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/2026%2520HAN/*&output=json&fl=timestamp,original,statuscode,digest&filter=statuscode:200&collapse=urlkey&limit=500
     purpose: U14 (HAN 822 PDF URL, ev-002)
+  # HAN PDFs located through the Wayback index of the 2026 HAN folder (capture
+  # gh-46882552315-1, 2026-12-02); fetched from pa.gov, not from the archive.
+  - source_id: doh_han_pdf
+    url: https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/2026%20HAN/2026-822-05-01-ADV-%20Measles_Lebanon.pdf
+    purpose: U14, ev-002 (HAN 822, Lebanon County advisory)
+  - source_id: doh_han_pdf
+    url: https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/2026%20HAN/2026-830-06-17-Wastewater%20measles.pdf
+    purpose: ev-003 (HAN 830, measles RNA in Delaware County wastewater)
