@@ -1,0 +1,22 @@
+{
+  "bytes": 288731,
+  "capture_key": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/2026%20HAN/2026-830-06-17-Wastewater%20measles.pdf",
+  "compression": null,
+  "content_hash": "a28ce9044d62cfa416cc0b4ff18907697b4d85c5fee0386232fd4caaae167ab3",
+  "ext": "pdf",
+  "extra": {
+    "capture_id": "gh-47154464097-1:18:doh_han_pdf",
+    "final_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/2026%20HAN/2026-830-06-17-Wastewater%20measles.pdf",
+    "purpose": "ev-003 (HAN 830, measles RNA in Delaware County wastewater)"
+  },
+  "fetched_at_et": "2026-12-03T11:47:31-05:00",
+  "fetched_at_utc": "2026-12-03T16:47:31Z",
+  "http_status": 200,
+  "normaliser": "identity:1",
+  "parser_hint": "doh_han_pdf",
+  "raw_path": "data/raw/doh_han_pdf/2026/20261203T164731Z_8e1973de182b.pdf",
+  "sha256": "8e1973de182b8f28ab1686bdcebf1684ef0919bb20804f4632f6617420207908",
+  "source_id": "doh_han_pdf",
+  "stored_sha256": "8e1973de182b8f28ab1686bdcebf1684ef0919bb20804f4632f6617420207908",
+  "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/2026%20HAN/2026-830-06-17-Wastewater%20measles.pdf"
+}
