@@ -8,6 +8,10 @@
       "seeded_utc": "2026-10-07T11:59:54Z",
       "sha256": "7e170d8e9053e6857986e627dca85c51b28a292423b95ffcccb4445202baa0d6"
     },
+    "events_urls_2026-12-04.csv": {
+      "seeded_utc": "2026-12-04T01:01:21Z",
+      "sha256": "d0baaa80044794796bfc531af9dac6bd1037ff7d513a419a98d04ae97e0031e4"
+    },
     "statewide_backfill.csv": {
       "seeded_utc": "2026-10-07T03:44:34Z",
       "sha256": "d42bd061ee8f15c48de313f43917a6942b1f4c7fd4472dad4bdd43fde4708cec"
