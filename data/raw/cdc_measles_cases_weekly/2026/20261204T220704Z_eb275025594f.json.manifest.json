@@ -1,0 +1,21 @@
+{
+  "bytes": 16943,
+  "capture_key": null,
+  "compression": null,
+  "content_hash": "069f56a1cf1571295995a8a465a43d40f2a457a1b2e342695aab86fd222b933f",
+  "ext": "json",
+  "extra": {
+    "capture_id": "gh-47434887338-1:15:cdc_measles_cases_weekly",
+    "content_type": "application/json"
+  },
+  "fetched_at_et": "2026-12-04T17:07:04-05:00",
+  "fetched_at_utc": "2026-12-04T22:07:04Z",
+  "http_status": 200,
+  "normaliser": "json:1",
+  "parser_hint": "cdc_measles_cases_weekly",
+  "raw_path": "data/raw/cdc_measles_cases_weekly/2026/20261204T220704Z_eb275025594f.json",
+  "sha256": "eb275025594f9340d791ccc881ca5e8f78e04fb21c8ba073672e8d619ae3a95b",
+  "source_id": "cdc_measles_cases_weekly",
+  "stored_sha256": "eb275025594f9340d791ccc881ca5e8f78e04fb21c8ba073672e8d619ae3a95b",
+  "url": "https://www.cdc.gov/wcms/vizdata/measles/MeaslesCasesWeekly.json"
+}
