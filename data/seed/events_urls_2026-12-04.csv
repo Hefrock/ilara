@@ -1,0 +1,3 @@
+event_id,event_type,event_date,county_scope,title,detail,source_tier,source_label,source_url,url_status
+ev-002,health_alert,2026-05-01,Lebanon,HAN 822,Alert after three cases in Lebanon County (April 23 to 30),T1,DOH HAN,https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/2026%20HAN/2026-822-05-01-ADV-%20Measles_Lebanon.pdf,verified
+ev-003,health_alert,2026-06-17,Delaware,HAN 830,Measles RNA detected in wastewater in Delaware County (June 9 and 11),T1,DOH HAN,https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/2026%20HAN/2026-830-06-17-Wastewater%20measles.pdf,verified
