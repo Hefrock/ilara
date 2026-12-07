@@ -17,8 +17,8 @@ outbreak.
 > affiliated with or endorsed by any health department or agency. For official information see the
 > Pennsylvania Department of Health.
 
-The dashboard is rebuilt with each weekly data release (Mondays), so it can be a few days behind
-the Department of Health's own dashboard.
+The dashboard is rebuilt after every capture, so it usually reflects each Department of Health
+update within an hour or two.
 
 ## What it does
 
@@ -31,7 +31,7 @@ department's page.
 
 Every capture is saved exactly as received, with a SHA-256 hash, before anything else happens to
 it. The captures are then parsed into tables where each row records where it came from. Each week
-a data release is tagged and the dashboard is rebuilt.
+a data release is tagged. The dashboard is rebuilt after every capture.
 
 A county-level transmission model sits on top of the data. It is fitted to the reported county
 counts and makes forecasts one to four weeks ahead. Those forecasts are not published: they are

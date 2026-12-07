@@ -1,0 +1,54 @@
+name: pages
+
+# Public dashboard on GitHub Pages (ADR 0031, 0032). Rebuilt after every capture, reparse and
+# weekly release on main, so the site and the README badge follow the archive within minutes.
+# The --public build only: forecast and watchlist panels stay out until G4 (I11).
+on:
+  workflow_run:
+    workflows: [capture-dashboard, capture-light, reparse, release]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+# One deploy at a time; a newer run waits and then builds from the newest main.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  pages:
+    # A failed capture or release changed nothing worth publishing.
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync --frozen --all-extras
+
+      - name: Build public dashboard
+        run: uv run --frozen measles dashboard build --public --out public_site
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public_site
+
+      - id: deploy
+        uses: actions/deploy-pages@v4

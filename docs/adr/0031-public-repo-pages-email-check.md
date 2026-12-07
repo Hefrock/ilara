@@ -26,7 +26,7 @@ a shallow clone and was wrong.)
    pull request author's identity and they never land in the repository. A merge made on github.com is checked by the CI run on
    the push to main, after the fact: the check reports it, it cannot prevent it.
 3. **The public dashboard is published on GitHub Pages** by the weekly release workflow (job
-   `pages`), from the `--public` build only, so forecast and watchlist panels stay out until G4.
+   `pages`; since 2026-12-07 a separate workflow after every capture, ADR 0032), from the `--public` build only, so forecast and watchlist panels stay out until G4.
    The private-mode build stays a release artifact. Needs the Pages source set to GitHub
    Actions (B20).
 4. **Branch protection for main is wanted.** The capture and release bots push data commits
