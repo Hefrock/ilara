@@ -159,3 +159,21 @@ def test_dashboard_slots_are_off_peak_and_inside_the_cover_window() -> None:  # 
         assert int(minute) not in (0, 30), line  # the busiest minutes for the scheduler
         if dow == "1,3,5":  # update days: inside the cover window, after DOH's usual update
             assert schedule.COVER_START_HOUR_UTC <= int(hour) <= 22, line
+
+
+def test_pages_rebuilds_after_every_capture_and_release() -> None:  # ADR 0031, 0032
+    doc = load("pages.yml")
+    run = doc["on"]["workflow_run"]
+    assert set(run["workflows"]) == {"capture-dashboard", "capture-light", "reparse", "release"}
+    assert run["types"] == ["completed"] and run["branches"] == ["main"]
+    assert "workflow_dispatch" in doc["on"]
+    assert doc["permissions"] == {"contents": "read"}
+    job = doc["jobs"]["pages"]
+    assert job["permissions"] == {"contents": "read", "pages": "write", "id-token": "write"}
+    assert "conclusion == 'success'" in job["if"]  # a failed capture publishes nothing
+    runs = " ".join(s.get("run", "") for s in job["steps"])
+    assert "dashboard build --public" in runs  # never the private build (I11)
+    # Only pages.yml deploys, so a release does not deploy twice.
+    for name in (p.name for p in WF.glob("*.yml")):
+        if name != "pages.yml":
+            assert "deploy-pages" not in (WF / name).read_text(), name

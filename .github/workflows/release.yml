@@ -88,37 +88,4 @@ jobs:
           path: site/
           retention-days: 90
 
-  # Public dashboard on GitHub Pages (owner, 2026-12-01): the --public build only, so forecast
-  # and watchlist panels stay out until G4 (I11). Needs Settings > Pages > Source: GitHub Actions.
-  pages:
-    needs: release
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    permissions:
-      contents: read
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.ref_name }}
-
-      - uses: astral-sh/setup-uv@v6
-        with:
-          enable-cache: true
-
-      - name: Install dependencies
-        run: uv sync --frozen --all-extras
-
-      - name: Build public dashboard
-        run: uv run --frozen measles dashboard build --public --out public_site
-
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: public_site
-
-      - id: deploy
-        uses: actions/deploy-pages@v4
+  # The public dashboard is deployed by pages.yml after this workflow completes (ADR 0032).
