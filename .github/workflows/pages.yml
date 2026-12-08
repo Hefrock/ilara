@@ -30,7 +30,7 @@ jobs:
       id-token: write
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -50,5 +50,17 @@ jobs:
         with:
           path: public_site
 
+      # GitHub's deploy step sometimes cannot read the artifact just uploaded ("Fetching artifact
+      # metadata failed"); a whole-job re-run then finds two artifacts and fails too. Retry the
+      # deploy once in the same run after a pause (2026-12-07 and 12-08, ADR 0032).
       - id: deploy
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Wait before retrying the deploy
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+
+      - id: deploy_retry
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4

@@ -24,3 +24,7 @@ that waits builds from the newest main. A failed capture deploys nothing.
   repository.
 - The public build is the only one deployed, so forecast and watchlist panels stay out until
   G4 (I11), as before.
+- Amended 2026-12-08: GitHub's deploy step failed 3 times in the first 9 deploys, unable to
+  read the artifact just uploaded, and a whole-job re-run then fails on two artifacts. The deploy
+  is now retried once in the same run after a one-minute pause; only a second failure fails the
+  run and sends the failure email.

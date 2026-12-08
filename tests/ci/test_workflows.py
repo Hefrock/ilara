@@ -177,3 +177,13 @@ def test_pages_rebuilds_after_every_capture_and_release() -> None:  # ADR 0031, 
     for name in (p.name for p in WF.glob("*.yml")):
         if name != "pages.yml":
             assert "deploy-pages" not in (WF / name).read_text(), name
+
+
+def test_pages_deploy_is_retried_once_in_the_same_run() -> None:  # ADR 0032
+    steps = load("pages.yml")["jobs"]["pages"]["steps"]
+    by_id = {s["id"]: s for s in steps if "id" in s}
+    first, retry = by_id["deploy"], by_id["deploy_retry"]
+    assert first["continue-on-error"] is True
+    assert retry["if"] == "steps.deploy.outcome == 'failure'"
+    assert "continue-on-error" not in retry  # a second failure still fails the run
+    assert steps.index(first) < steps.index(retry)
