@@ -1,0 +1,21 @@
+{
+  "bytes": 665645,
+  "capture_key": null,
+  "compression": "gzip",
+  "content_hash": "8ad27a49533b234ba26026caae315abc7d52355fbe18c0e441a8062518a9fcd9",
+  "ext": "html",
+  "extra": {
+    "capture_id": "gh-48200043893-1:01:doh_measles_page",
+    "content_type": "text/html;charset=utf-8"
+  },
+  "fetched_at_et": "2026-12-08T19:53:45-05:00",
+  "fetched_at_utc": "2026-12-09T00:53:45Z",
+  "http_status": 200,
+  "normaliser": "generic_text:1",
+  "parser_hint": "doh_measles_page",
+  "raw_path": "data/raw/doh_measles_page/2026/20261209T005345Z_0072c1f4f8b0.html.gz",
+  "sha256": "0072c1f4f8b0783cf05dc6d826159cba04a207a1af644001668385cde9d94ba0",
+  "source_id": "doh_measles_page",
+  "stored_sha256": "451e32bb822b9e10b2b131e0716c5246666afedc5884d7f2b835248ec4f46bef",
+  "url": "https://www.pa.gov/agencies/health/diseases-conditions/infectious-disease/measles"
+}
