@@ -1,6 +1,6 @@
 # Data quality report
 
-Generated 2026-12-11T20:42:24Z by `measles quality` (engine 1.0.0). Latest dashboard data as of 2026-12-11 (DOH refreshed the report 2026-12-11T18:57:22Z). Regenerated on every capture run; flags are the durable record (`data_quality_flag`).
+Generated 2026-12-12T07:11:44Z by `measles quality` (engine 1.0.0). Latest dashboard data as of 2026-12-11 (DOH refreshed the report 2026-12-11T18:57:22Z). Regenerated on every capture run; flags are the durable record (`data_quality_flag`).
 
 Reported counts are a floor. Conflicts below are shown, not resolved (I5). Rows from the sensitivity store (news-derived, secondary) are labelled with their tier and are never used in default views.
 
@@ -29,25 +29,25 @@ Reported counts are a floor. Conflicts below are shown, not resolved (I5). Rows 
 
 ## Capture freshness
 
-- cdc_measles_cases_map: last outcome unchanged, last good 2026-12-11T07:15:14Z (13 h ago)
-- cdc_measles_cases_weekly: last outcome unchanged, last good 2026-12-11T07:15:19Z (13 h ago)
-- cdc_measles_national: last outcome changed, last good 2026-12-11T07:14:59Z (13 h ago)
-- cdc_measles_states_config: last outcome unchanged, last good 2026-12-11T07:15:04Z (13 h ago)
-- cdc_measles_weekly_config: last outcome unchanged, last good 2026-12-11T07:15:09Z (13 h ago)
-- census_cartographic: last outcome unchanged, last good 2026-12-11T07:14:54Z (13 h ago)
-- census_commuting: last outcome unchanged, last good 2026-12-11T07:14:47Z (13 h ago)
-- census_commuting_index: last outcome changed, last good 2026-12-11T07:14:53Z (13 h ago)
-- census_popest_agesex: last outcome unchanged, last good 2026-12-11T07:14:42Z (13 h ago)
-- census_popest_totals: last outcome unchanged, last good 2026-12-11T07:14:37Z (13 h ago)
-- doh_dashboard: last outcome changed, last good 2026-12-11T20:42:22Z (0 h ago)
-- doh_han_index: last outcome unchanged, last good 2026-12-11T07:14:22Z (13 h ago)
+- cdc_measles_cases_map: last outcome changed, last good 2026-12-12T07:11:32Z (0 h ago)
+- cdc_measles_cases_weekly: last outcome changed, last good 2026-12-12T07:11:37Z (0 h ago)
+- cdc_measles_national: last outcome changed, last good 2026-12-12T07:11:17Z (0 h ago)
+- cdc_measles_states_config: last outcome unchanged, last good 2026-12-12T07:11:22Z (0 h ago)
+- cdc_measles_weekly_config: last outcome unchanged, last good 2026-12-12T07:11:27Z (0 h ago)
+- census_cartographic: last outcome unchanged, last good 2026-12-12T07:11:12Z (0 h ago)
+- census_commuting: last outcome unchanged, last good 2026-12-12T07:11:05Z (0 h ago)
+- census_commuting_index: last outcome changed, last good 2026-12-12T07:11:12Z (0 h ago)
+- census_popest_agesex: last outcome unchanged, last good 2026-12-12T07:11:00Z (0 h ago)
+- census_popest_totals: last outcome unchanged, last good 2026-12-12T07:10:56Z (0 h ago)
+- doh_dashboard: last outcome changed, last good 2026-12-11T20:42:22Z (10 h ago)
+- doh_han_index: last outcome changed, last good 2026-12-12T07:10:40Z (0 h ago)
 - doh_han_pdf: one-time backfill, last good 2026-12-03T16:47:36Z
-- doh_measles_page: last outcome unchanged, last good 2026-12-11T07:14:12Z (13 h ago)
-- doh_newsroom: last outcome unchanged, last good 2026-12-11T07:14:17Z (13 h ago)
+- doh_measles_page: last outcome unchanged, last good 2026-12-12T07:10:30Z (0 h ago)
+- doh_newsroom: last outcome changed, last good 2026-12-12T07:10:35Z (0 h ago)
 - doh_release: one-time backfill, last good 2026-10-07T20:06:08Z
-- doh_school_imm_county: last outcome unchanged, last good 2026-12-11T07:14:26Z (13 h ago)
-- doh_school_imm_school: last outcome unchanged, last good 2026-12-11T07:14:31Z (13 h ago)
-- local_hd_lancaster: last outcome changed, last good 2026-12-11T07:15:24Z (13 h ago)
+- doh_school_imm_county: last outcome unchanged, last good 2026-12-12T07:10:45Z (0 h ago)
+- doh_school_imm_school: last outcome unchanged, last good 2026-12-12T07:10:50Z (0 h ago)
+- local_hd_lancaster: last outcome unchanged, last good 2026-12-12T07:11:42Z (0 h ago)
 - wayback_cdx: one-time backfill, last good 2026-12-02T12:37:14Z
 
 ## Implied counts
@@ -96,7 +96,7 @@ Reported counts are a floor. Conflicts below are shown, not resolved (I5). Rows 
 
 ## Source conflicts
 
-- curated case_state 2026-08-25|doh_release|calendar_year: cum_cases 393, counties_with_cases 28 (ab7b6de37998); cum_cases 393, counties_with_cases 29 (ccf7dcb81392)
+- curated case_state 2026-08-25|doh_release|calendar_year: cum_cases 393, counties_with_cases 29 (ccf7dcb81392); cum_cases 393, counties_with_cases 28 (ab7b6de37998)
 
 ## Non-monotonic series
 
