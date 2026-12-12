@@ -1,0 +1,21 @@
+{
+  "bytes": 714620,
+  "capture_key": null,
+  "compression": "gzip",
+  "content_hash": "c16dfe9340ae37fca05a3b177071c72e438577fbc9879560fa58231191fcde20",
+  "ext": "html",
+  "extra": {
+    "capture_id": "gh-48945473508-1:03:doh_han_index",
+    "content_type": "text/html;charset=utf-8"
+  },
+  "fetched_at_et": "2026-12-12T02:10:35-05:00",
+  "fetched_at_utc": "2026-12-12T07:10:35Z",
+  "http_status": 200,
+  "normaliser": "generic_text:1",
+  "parser_hint": "doh_han_index",
+  "raw_path": "data/raw/doh_han_index/2026/20261212T071035Z_028c692d337b.html.gz",
+  "sha256": "028c692d337b4b03e55a534b439feebb9cb9b404755246f7ff78756ab33f0938",
+  "source_id": "doh_han_index",
+  "stored_sha256": "e318ac6ba2dcb54090107e14e579b10fc5e82ab333c2507617e1d623d4c8abe3",
+  "url": "https://www.pa.gov/agencies/health/healthcare-and-public-health-professionals/han"
+}
