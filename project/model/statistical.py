@@ -28,6 +28,7 @@ import numpy as np
 from ingest import access
 
 VERSION = "s1"
+FROZEN_FROM = date(2026, 12, 16)  # first scored origin; rules frozen (ADR 0033)
 GROWTH_MIN, GROWTH_MAX = 0.5, 2.0
 K_MIN, K_MAX = 1.0, 1000.0
 WEEKS = 4

@@ -53,3 +53,11 @@ def test_group_uncertainty_resamples_origins() -> None:
     s = u[1]["state"]
     assert s["origins"] == 4 and s["diff"] == pytest.approx(0.5)
     assert s["low"] <= s["diff"] <= s["high"] and s["low"] >= -1.0 and s["high"] <= 2.0
+
+
+def test_s1_rules_are_frozen() -> None:
+    """ADR 0033: s1 is frozen; changing a rule means a new comparator version."""
+    assert st.VERSION == "s1"
+    assert date(2026, 12, 16) == st.FROZEN_FROM
+    rules = (st.GROWTH_MIN, st.GROWTH_MAX, st.K_MIN, st.K_MAX, st.WEEKS)
+    assert rules == (0.5, 2.0, 1.0, 1000.0, 4)
