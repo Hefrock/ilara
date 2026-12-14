@@ -1,0 +1,21 @@
+{
+  "bytes": 330378,
+  "capture_key": null,
+  "compression": "gzip",
+  "content_hash": "604b875e7133fe2674bc6965747e1ae32db82633854cc60e4ecb24228d3c6260",
+  "ext": "html",
+  "extra": {
+    "capture_id": "gh-49217830382-1:09:census_commuting_index",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  "fetched_at_et": "2026-12-14T00:14:53-05:00",
+  "fetched_at_utc": "2026-12-14T05:14:53Z",
+  "http_status": 200,
+  "normaliser": "generic_text:1",
+  "parser_hint": "census_commuting_index",
+  "raw_path": "data/raw/census_commuting_index/2026/20261214T051453Z_7e7eb0f86f26.html.gz",
+  "sha256": "7e7eb0f86f261522e7053f925333cae9912b0fe8414fd51a1e67f87cacdebf06",
+  "source_id": "census_commuting_index",
+  "stored_sha256": "a9ef00cbb1cd6de4ce2757ffa99295d70d9cc3c1ec8e2be52c2eeaf26dc8f4d1",
+  "url": "https://www.census.gov/data/tables/2020/demo/metro-micro/commuting-flows-2020.html"
+}
