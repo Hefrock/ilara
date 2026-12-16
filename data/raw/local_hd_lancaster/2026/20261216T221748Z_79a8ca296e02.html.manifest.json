@@ -1,0 +1,21 @@
+{
+  "bytes": 92293,
+  "capture_key": null,
+  "compression": null,
+  "content_hash": "1d9989233b92ec803233b5d344b2c2fff549ee8961d720aa6114b1d92156885b",
+  "ext": "html",
+  "extra": {
+    "capture_id": "gh-49918679991-1:16:local_hd_lancaster",
+    "content_type": "text/html; charset=utf-8"
+  },
+  "fetched_at_et": "2026-12-16T17:17:48-05:00",
+  "fetched_at_utc": "2026-12-16T22:17:48Z",
+  "http_status": 200,
+  "normaliser": "generic_text:1",
+  "parser_hint": "local_hd_lancaster",
+  "raw_path": "data/raw/local_hd_lancaster/2026/20261216T221748Z_79a8ca296e02.html",
+  "sha256": "79a8ca296e02dec8b147405f032ea9ca5806074f2dd14067e41ced102811f0be",
+  "source_id": "local_hd_lancaster",
+  "stored_sha256": "79a8ca296e02dec8b147405f032ea9ca5806074f2dd14067e41ced102811f0be",
+  "url": "https://www.lancastercountypa.gov/2983/Measles"
+}
