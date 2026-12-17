@@ -1,6 +1,6 @@
 # Data quality report
 
-Generated 2026-12-17T00:55:36Z by `measles quality` (engine 1.0.0). Latest dashboard data as of 2026-12-16 (DOH refreshed the report 2026-12-16T19:30:22Z). Regenerated on every capture run; flags are the durable record (`data_quality_flag`).
+Generated 2026-12-17T01:25:13Z by `measles quality` (engine 1.0.0). Latest dashboard data as of 2026-12-16 (DOH refreshed the report 2026-12-16T19:30:22Z). Regenerated on every capture run; flags are the durable record (`data_quality_flag`).
 
 Reported counts are a floor. Conflicts below are shown, not resolved (I5). Rows from the sensitivity store (news-derived, secondary) are labelled with their tier and are never used in default views.
 
@@ -39,7 +39,7 @@ Reported counts are a floor. Conflicts below are shown, not resolved (I5). Rows 
 - census_commuting_index: last outcome changed, last good 2026-12-16T22:17:22Z (3 h ago)
 - census_popest_agesex: last outcome unchanged, last good 2026-12-16T22:17:11Z (3 h ago)
 - census_popest_totals: last outcome unchanged, last good 2026-12-16T22:17:06Z (3 h ago)
-- doh_dashboard: last outcome changed, last good 2026-12-17T00:55:34Z (0 h ago)
+- doh_dashboard: last outcome changed, last good 2026-12-17T01:25:11Z (0 h ago)
 - doh_han_index: last outcome changed, last good 2026-12-16T22:16:51Z (3 h ago)
 - doh_han_pdf: one-time backfill, last good 2026-12-03T16:47:36Z
 - doh_measles_page: last outcome changed, last good 2026-12-16T22:16:41Z (3 h ago)
@@ -133,7 +133,7 @@ Reported counts are a floor. Conflicts below are shown, not resolved (I5). Rows 
 - curated doh_dashboard 2026-12-09 (calendar_year): 67 county rows sum to 1864; curated doh_dashboard:c2de12d0a3bb (T1) total 1864 (consistent)
 - curated doh_dashboard 2026-12-11 (calendar_year): 67 county rows sum to 1906; curated doh_dashboard:1ed3d232d3eb (T1) total 1906 (consistent)
 - curated doh_dashboard 2026-12-14 (calendar_year): 67 county rows sum to 1930; curated doh_dashboard:283281963dea (T1) total 1930 (consistent)
-- curated doh_dashboard 2026-12-16 (calendar_year): 67 county rows sum to 1961; curated doh_dashboard:5112c4689553 (T1) total 1961 (consistent)
+- curated doh_dashboard 2026-12-16 (calendar_year): 67 county rows sum to 1961; curated doh_dashboard:232ee8c7f705 (T1) total 1961 (consistent)
 - sensitivity seed_t3_county 2026-08-25 (unknown): 2 county rows sum to 214; sensitivity seed_statewide:sw-m06 (T3-derived) total 393 [compared, cross-source, not flagged]
 - sensitivity seed_t3_county 2026-09-17 (unknown): 9 county rows sum to 629; sensitivity seed_statewide:sw-m07 (T3-derived) total 767 [compared, cross-source, not flagged]
 - sensitivity seed_t3_county 2026-09-21 (unknown): 3 county rows sum to 514; sensitivity seed_statewide:sw-007 (T3-derived) total 792 [compared, cross-source, not flagged]
