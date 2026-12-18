@@ -1,6 +1,6 @@
 # Data quality report
 
-Generated 2026-12-17T19:13:59Z by `measles quality` (engine 1.0.0). Latest dashboard data as of 2026-12-16 (DOH refreshed the report 2026-12-16T19:30:22Z). Regenerated on every capture run; flags are the durable record (`data_quality_flag`).
+Generated 2026-12-18T19:11:02Z by `measles quality` (engine 1.0.0). Latest dashboard data as of 2026-12-16 (DOH refreshed the report 2026-12-16T19:30:22Z). Regenerated on every capture run; flags are the durable record (`data_quality_flag`).
 
 Reported counts are a floor. Conflicts below are shown, not resolved (I5). Rows from the sensitivity store (news-derived, secondary) are labelled with their tier and are never used in default views.
 
@@ -29,25 +29,25 @@ Reported counts are a floor. Conflicts below are shown, not resolved (I5). Rows 
 
 ## Capture freshness
 
-- cdc_measles_cases_map: last outcome unchanged, last good 2026-12-17T19:13:47Z (0 h ago)
-- cdc_measles_cases_weekly: last outcome unchanged, last good 2026-12-17T19:13:52Z (0 h ago)
-- cdc_measles_national: last outcome changed, last good 2026-12-17T19:13:32Z (0 h ago)
-- cdc_measles_states_config: last outcome unchanged, last good 2026-12-17T19:13:37Z (0 h ago)
-- cdc_measles_weekly_config: last outcome unchanged, last good 2026-12-17T19:13:42Z (0 h ago)
-- census_cartographic: last outcome unchanged, last good 2026-12-17T19:13:26Z (0 h ago)
-- census_commuting: last outcome unchanged, last good 2026-12-17T19:13:19Z (0 h ago)
-- census_commuting_index: last outcome changed, last good 2026-12-17T19:13:26Z (0 h ago)
-- census_popest_agesex: last outcome unchanged, last good 2026-12-17T19:13:14Z (0 h ago)
-- census_popest_totals: last outcome unchanged, last good 2026-12-17T19:13:09Z (0 h ago)
-- doh_dashboard: last outcome changed, last good 2026-12-17T18:26:27Z (1 h ago)
-- doh_han_index: last outcome unchanged, last good 2026-12-17T19:12:54Z (0 h ago)
+- cdc_measles_cases_map: last outcome changed, last good 2026-12-18T19:10:49Z (0 h ago)
+- cdc_measles_cases_weekly: last outcome changed, last good 2026-12-18T19:10:54Z (0 h ago)
+- cdc_measles_national: last outcome changed, last good 2026-12-18T19:10:34Z (0 h ago)
+- cdc_measles_states_config: last outcome unchanged, last good 2026-12-18T19:10:39Z (0 h ago)
+- cdc_measles_weekly_config: last outcome unchanged, last good 2026-12-18T19:10:44Z (0 h ago)
+- census_cartographic: last outcome unchanged, last good 2026-12-18T19:10:29Z (0 h ago)
+- census_commuting: last outcome unchanged, last good 2026-12-18T19:10:22Z (0 h ago)
+- census_commuting_index: last outcome changed, last good 2026-12-18T19:10:29Z (0 h ago)
+- census_popest_agesex: last outcome unchanged, last good 2026-12-18T19:10:17Z (0 h ago)
+- census_popest_totals: last outcome unchanged, last good 2026-12-18T19:10:12Z (0 h ago)
+- doh_dashboard: last outcome changed, last good 2026-12-17T18:26:27Z (25 h ago)
+- doh_han_index: last outcome changed, last good 2026-12-18T19:09:57Z (0 h ago)
 - doh_han_pdf: one-time backfill, last good 2026-12-03T16:47:36Z
-- doh_measles_page: last outcome unchanged, last good 2026-12-17T19:12:44Z (0 h ago)
-- doh_newsroom: last outcome unchanged, last good 2026-12-17T19:12:49Z (0 h ago)
+- doh_measles_page: last outcome changed, last good 2026-12-18T19:09:47Z (0 h ago)
+- doh_newsroom: last outcome changed, last good 2026-12-18T19:09:52Z (0 h ago)
 - doh_release: one-time backfill, last good 2026-10-07T20:06:08Z
-- doh_school_imm_county: last outcome unchanged, last good 2026-12-17T19:12:59Z (0 h ago)
-- doh_school_imm_school: last outcome unchanged, last good 2026-12-17T19:13:04Z (0 h ago)
-- local_hd_lancaster: last outcome changed, last good 2026-12-17T19:13:57Z (0 h ago)
+- doh_school_imm_county: last outcome unchanged, last good 2026-12-18T19:10:02Z (0 h ago)
+- doh_school_imm_school: last outcome unchanged, last good 2026-12-18T19:10:07Z (0 h ago)
+- local_hd_lancaster: last outcome unchanged, last good 2026-12-18T19:11:00Z (0 h ago)
 - wayback_cdx: one-time backfill, last good 2026-12-02T12:37:14Z
 
 ## Implied counts
@@ -256,6 +256,7 @@ Gate G2: **not yet** (0 of 2 consecutive weeks covered by scheduled runs alone).
 | Fri 2026-12-11 | covered | workflow_dispatch | 4 |
 | Mon 2026-12-14 | covered | workflow_dispatch | 4 |
 | Wed 2026-12-16 | covered | schedule, workflow_dispatch | 0 |
+| Fri 2026-12-18 | pending | - | 0 |
 
 ## Quarantine
 
