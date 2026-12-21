@@ -2,6 +2,13 @@
 
 Weekly data releases (HANDOFF WP4). Unofficial independent project; counts are a floor. Each release manifest is in `data/releases/`.
 
+## data-2026-W51 (2026-12-14 to week end, ET)
+
+- Dashboard as of 2026-12-18: 1978 cases (calendar year), 46 counties, 442 hospitalized, 11 deaths, 77 new in the last 7 days.
+- Capture days covered: 3 of 3
+- New rows: case_county 201, case_state 7, event 0
+- Data commit: `1d39bf035b674931888759ec8f58899be4ae2e73`
+
 ## data-2026-W50 (2026-12-07 to week end, ET)
 
 - Dashboard as of 2026-12-11: 1906 cases (calendar year), 46 counties, 407 hospitalized, 9 deaths, 111 new in the last 7 days.
