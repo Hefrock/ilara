@@ -1,14 +1,15 @@
 # Data quality report
 
-Generated 2026-12-20T18:44:29Z by `measles quality` (engine 1.0.0). Latest dashboard data as of 2026-12-18 (DOH refreshed the report 2026-12-18T19:00:01Z). Regenerated on every capture run; flags are the durable record (`data_quality_flag`).
+Generated 2026-12-21T20:42:51Z by `measles quality` (engine 1.0.0). Latest dashboard data as of 2026-12-21 (DOH refreshed the report 2026-12-21T18:59:53Z). Regenerated on every capture run; flags are the durable record (`data_quality_flag`).
 
 Reported counts are a floor. Conflicts below are shown, not resolved (I5). Rows from the sensitivity store (news-derived, secondary) are labelled with their tier and are never used in default views.
 
 ## Open flags
 
-- **CUM_DECREASE** (2)
+- **CUM_DECREASE** (3)
   - curated: curated county calendar_year|42053: 2 on 2026-10-16 (doh_dashboard:9f30e9452b4a (T1)) then 0 on 2026-10-19 (doh_dashboard:70e0a95365a3 (T1))
   - curated: curated county calendar_year|42087: 194 on 2026-10-19 (doh_dashboard:70e0a95365a3 (T1)) then 193 on 2026-10-21 (doh_dashboard:ef551822417a (T1))
+  - curated: curated county calendar_year|42001: 3 on 2026-12-18 (doh_dashboard:083866c9ca01 (T1)) then 2 on 2026-12-21 (doh_dashboard:962c0d192907 (T1))
 - **DATE_TO_CONFIRM** (4)
   - curated: data/seed/statewide_backfill.csv sw-004: date to confirm
   - curated: data/seed/statewide_backfill.csv sw-005: date to confirm
@@ -29,25 +30,25 @@ Reported counts are a floor. Conflicts below are shown, not resolved (I5). Rows 
 
 ## Capture freshness
 
-- cdc_measles_cases_map: last outcome unchanged, last good 2026-12-20T18:44:17Z (0 h ago)
-- cdc_measles_cases_weekly: last outcome unchanged, last good 2026-12-20T18:44:22Z (0 h ago)
-- cdc_measles_national: last outcome unchanged, last good 2026-12-20T18:44:02Z (0 h ago)
-- cdc_measles_states_config: last outcome unchanged, last good 2026-12-20T18:44:07Z (0 h ago)
-- cdc_measles_weekly_config: last outcome unchanged, last good 2026-12-20T18:44:12Z (0 h ago)
-- census_cartographic: last outcome unchanged, last good 2026-12-20T18:43:57Z (0 h ago)
-- census_commuting: last outcome unchanged, last good 2026-12-20T18:43:42Z (0 h ago)
-- census_commuting_index: last outcome changed, last good 2026-12-20T18:43:57Z (0 h ago)
-- census_popest_agesex: last outcome unchanged, last good 2026-12-20T18:43:36Z (0 h ago)
-- census_popest_totals: last outcome unchanged, last good 2026-12-20T18:43:31Z (0 h ago)
-- doh_dashboard: last outcome changed, last good 2026-12-19T17:37:53Z (25 h ago)
-- doh_han_index: last outcome unchanged, last good 2026-12-20T18:43:17Z (0 h ago)
+- cdc_measles_cases_map: last outcome unchanged, last good 2026-12-20T18:44:17Z (26 h ago)
+- cdc_measles_cases_weekly: last outcome unchanged, last good 2026-12-20T18:44:22Z (26 h ago)
+- cdc_measles_national: last outcome unchanged, last good 2026-12-20T18:44:02Z (26 h ago)
+- cdc_measles_states_config: last outcome unchanged, last good 2026-12-20T18:44:07Z (26 h ago)
+- cdc_measles_weekly_config: last outcome unchanged, last good 2026-12-20T18:44:12Z (26 h ago)
+- census_cartographic: last outcome unchanged, last good 2026-12-20T18:43:57Z (26 h ago)
+- census_commuting: last outcome unchanged, last good 2026-12-20T18:43:42Z (26 h ago)
+- census_commuting_index: last outcome changed, last good 2026-12-20T18:43:57Z (26 h ago)
+- census_popest_agesex: last outcome unchanged, last good 2026-12-20T18:43:36Z (26 h ago)
+- census_popest_totals: last outcome unchanged, last good 2026-12-20T18:43:31Z (26 h ago)
+- doh_dashboard: last outcome changed, last good 2026-12-21T20:42:48Z (0 h ago)
+- doh_han_index: last outcome unchanged, last good 2026-12-20T18:43:17Z (26 h ago)
 - doh_han_pdf: one-time backfill, last good 2026-12-03T16:47:36Z
-- doh_measles_page: last outcome unchanged, last good 2026-12-20T18:43:08Z (0 h ago)
-- doh_newsroom: last outcome unchanged, last good 2026-12-20T18:43:12Z (0 h ago)
+- doh_measles_page: last outcome unchanged, last good 2026-12-20T18:43:08Z (26 h ago)
+- doh_newsroom: last outcome unchanged, last good 2026-12-20T18:43:12Z (26 h ago)
 - doh_release: one-time backfill, last good 2026-10-07T20:06:08Z
-- doh_school_imm_county: last outcome unchanged, last good 2026-12-20T18:43:21Z (0 h ago)
-- doh_school_imm_school: last outcome unchanged, last good 2026-12-20T18:43:26Z (0 h ago)
-- local_hd_lancaster: last outcome changed, last good 2026-12-20T18:44:27Z (0 h ago)
+- doh_school_imm_county: last outcome unchanged, last good 2026-12-20T18:43:21Z (26 h ago)
+- doh_school_imm_school: last outcome unchanged, last good 2026-12-20T18:43:26Z (26 h ago)
+- local_hd_lancaster: last outcome changed, last good 2026-12-20T18:44:27Z (26 h ago)
 - wayback_cdx: one-time backfill, last good 2026-12-02T12:37:14Z
 
 ## Implied counts
@@ -96,10 +97,11 @@ Reported counts are a floor. Conflicts below are shown, not resolved (I5). Rows 
 
 ## Source conflicts
 
-- curated case_state 2026-08-25|doh_release|calendar_year: cum_cases 393, counties_with_cases 29 (ccf7dcb81392); cum_cases 393, counties_with_cases 28 (ab7b6de37998)
+- curated case_state 2026-08-25|doh_release|calendar_year: cum_cases 393, counties_with_cases 28 (ab7b6de37998); cum_cases 393, counties_with_cases 29 (ccf7dcb81392)
 
 ## Non-monotonic series
 
+- curated county calendar_year|42001: 3 (2026-12-18) -> 2 (2026-12-21)
 - curated county calendar_year|42053: 2 (2026-10-16) -> 0 (2026-10-19)
 - curated county calendar_year|42087: 194 (2026-10-19) -> 193 (2026-10-21)
 
@@ -135,6 +137,7 @@ Reported counts are a floor. Conflicts below are shown, not resolved (I5). Rows 
 - curated doh_dashboard 2026-12-14 (calendar_year): 67 county rows sum to 1930; curated doh_dashboard:283281963dea (T1) total 1930 (consistent)
 - curated doh_dashboard 2026-12-16 (calendar_year): 67 county rows sum to 1961; curated doh_dashboard:a437c4ffcdbe (T1) total 1961 (consistent)
 - curated doh_dashboard 2026-12-18 (calendar_year): 67 county rows sum to 1978; curated doh_dashboard:083866c9ca01 (T1) total 1978 (consistent)
+- curated doh_dashboard 2026-12-21 (calendar_year): 67 county rows sum to 1984; curated doh_dashboard:962c0d192907 (T1) total 1984 (consistent)
 - sensitivity seed_t3_county 2026-08-25 (unknown): 2 county rows sum to 214; sensitivity seed_statewide:sw-m06 (T3-derived) total 393 [compared, cross-source, not flagged]
 - sensitivity seed_t3_county 2026-09-17 (unknown): 9 county rows sum to 629; sensitivity seed_statewide:sw-m07 (T3-derived) total 767 [compared, cross-source, not flagged]
 - sensitivity seed_t3_county 2026-09-21 (unknown): 3 county rows sum to 514; sensitivity seed_statewide:sw-007 (T3-derived) total 792 [compared, cross-source, not flagged]
@@ -204,6 +207,8 @@ Reported counts are a floor. Conflicts below are shown, not resolved (I5). Rows 
 - dashboard 2026-12-16: since_april 1949
 - dashboard 2026-12-18: calendar_year 1978
 - dashboard 2026-12-18: since_april 1966
+- dashboard 2026-12-21: calendar_year 1984
+- dashboard 2026-12-21: since_april 1972
 
 ## Growth steps
 
@@ -220,7 +225,7 @@ Reported counts are a floor. Conflicts below are shown, not resolved (I5). Rows 
 - 2026-09: 540 (2026-09-02, curated doh_release, T1, calendar_year); 624 (2026-09-09, curated doh_release, T1, calendar_year); 676 (2026-09-11, curated doh_release, T1, calendar_year); 676 (2026-09-11, curated sw-006, T1, unknown); 693 (2026-09-14, curated doh_release, T1, calendar_year); 731 (2026-09-16, curated doh_release, T1, calendar_year); 835 (2026-09-23, curated doh_release, T1, calendar_year); 890 (2026-09-25, curated doh_release, T1, calendar_year); 903 (2026-09-28, curated doh_release, T1, calendar_year); 943 (2026-09-30, curated doh_release, T1, calendar_year); 943 (2026-09-30, curated sw-009, T1, unknown); 767 (2026-09-17, sensitivity sw-m07, T3-derived, unknown); 792 (2026-09-21, sensitivity sw-007, T3-derived, unknown); 903 (2026-09-28, sensitivity sw-008, T3-derived, unknown)
 - 2026-10: 977 (2026-10-02, curated doh_release, T1, calendar_year); 1004 (2026-10-05, curated doh_dashboard, T1, calendar_year); 992 (2026-10-05, curated doh_dashboard, T1, since_april); 1078 (2026-10-07, curated doh_dashboard, T1, calendar_year); 1066 (2026-10-07, curated doh_dashboard, T1, since_april); 1136 (2026-10-09, curated doh_dashboard, T1, calendar_year); 1124 (2026-10-09, curated doh_dashboard, T1, since_april); 1222 (2026-10-14, curated doh_dashboard, T1, calendar_year); 1210 (2026-10-14, curated doh_dashboard, T1, since_april); 1260 (2026-10-16, curated doh_dashboard, T1, calendar_year); 1248 (2026-10-16, curated doh_dashboard, T1, since_april); 1286 (2026-10-19, curated doh_dashboard, T1, calendar_year); 1274 (2026-10-19, curated doh_dashboard, T1, since_april); 1317 (2026-10-21, curated doh_dashboard, T1, calendar_year); 1305 (2026-10-21, curated doh_dashboard, T1, since_april); 1338 (2026-10-23, curated doh_dashboard, T1, calendar_year); 1326 (2026-10-23, curated doh_dashboard, T1, since_april); 1360 (2026-10-26, curated doh_dashboard, T1, calendar_year); 1348 (2026-10-26, curated doh_dashboard, T1, since_april); 1398 (2026-10-28, curated doh_dashboard, T1, calendar_year); 1386 (2026-10-28, curated doh_dashboard, T1, since_april); 1426 (2026-10-30, curated doh_dashboard, T1, calendar_year); 1414 (2026-10-30, curated doh_dashboard, T1, since_april); 1004 (2026-10-05, sensitivity sw-010, T3-derived, unknown)
 - 2026-11: 1433 (2026-11-02, curated doh_dashboard, T1, calendar_year); 1421 (2026-11-02, curated doh_dashboard, T1, since_april); 1467 (2026-11-04, curated doh_dashboard, T1, calendar_year); 1455 (2026-11-04, curated doh_dashboard, T1, since_april); 1487 (2026-11-06, curated doh_dashboard, T1, calendar_year); 1475 (2026-11-06, curated doh_dashboard, T1, since_april); 1505 (2026-11-09, curated doh_dashboard, T1, calendar_year); 1493 (2026-11-09, curated doh_dashboard, T1, since_april); 1542 (2026-11-13, curated doh_dashboard, T1, calendar_year); 1530 (2026-11-13, curated doh_dashboard, T1, since_april); 1561 (2026-11-16, curated doh_dashboard, T1, calendar_year); 1549 (2026-11-16, curated doh_dashboard, T1, since_april); 1589 (2026-11-18, curated doh_dashboard, T1, calendar_year); 1577 (2026-11-18, curated doh_dashboard, T1, since_april); 1631 (2026-11-20, curated doh_dashboard, T1, calendar_year); 1619 (2026-11-20, curated doh_dashboard, T1, since_april); 1638 (2026-11-23, curated doh_dashboard, T1, calendar_year); 1626 (2026-11-23, curated doh_dashboard, T1, since_april); 1679 (2026-11-25, curated doh_dashboard, T1, calendar_year); 1667 (2026-11-25, curated doh_dashboard, T1, since_april); 1707 (2026-11-30, curated doh_dashboard, T1, calendar_year); 1695 (2026-11-30, curated doh_dashboard, T1, since_april)
-- 2026-12: 1771 (2026-12-02, curated doh_dashboard, T1, calendar_year); 1759 (2026-12-02, curated doh_dashboard, T1, since_april); 1804 (2026-12-04, curated doh_dashboard, T1, calendar_year); 1792 (2026-12-04, curated doh_dashboard, T1, since_april); 1820 (2026-12-07, curated doh_dashboard, T1, calendar_year); 1808 (2026-12-07, curated doh_dashboard, T1, since_april); 1864 (2026-12-09, curated doh_dashboard, T1, calendar_year); 1852 (2026-12-09, curated doh_dashboard, T1, since_april); 1906 (2026-12-11, curated doh_dashboard, T1, calendar_year); 1894 (2026-12-11, curated doh_dashboard, T1, since_april); 1930 (2026-12-14, curated doh_dashboard, T1, calendar_year); 1918 (2026-12-14, curated doh_dashboard, T1, since_april); 1961 (2026-12-16, curated doh_dashboard, T1, calendar_year); 1949 (2026-12-16, curated doh_dashboard, T1, since_april); 1978 (2026-12-18, curated doh_dashboard, T1, calendar_year); 1966 (2026-12-18, curated doh_dashboard, T1, since_april)
+- 2026-12: 1771 (2026-12-02, curated doh_dashboard, T1, calendar_year); 1759 (2026-12-02, curated doh_dashboard, T1, since_april); 1804 (2026-12-04, curated doh_dashboard, T1, calendar_year); 1792 (2026-12-04, curated doh_dashboard, T1, since_april); 1820 (2026-12-07, curated doh_dashboard, T1, calendar_year); 1808 (2026-12-07, curated doh_dashboard, T1, since_april); 1864 (2026-12-09, curated doh_dashboard, T1, calendar_year); 1852 (2026-12-09, curated doh_dashboard, T1, since_april); 1906 (2026-12-11, curated doh_dashboard, T1, calendar_year); 1894 (2026-12-11, curated doh_dashboard, T1, since_april); 1930 (2026-12-14, curated doh_dashboard, T1, calendar_year); 1918 (2026-12-14, curated doh_dashboard, T1, since_april); 1961 (2026-12-16, curated doh_dashboard, T1, calendar_year); 1949 (2026-12-16, curated doh_dashboard, T1, since_april); 1978 (2026-12-18, curated doh_dashboard, T1, calendar_year); 1966 (2026-12-18, curated doh_dashboard, T1, since_april); 1984 (2026-12-21, curated doh_dashboard, T1, calendar_year); 1972 (2026-12-21, curated doh_dashboard, T1, since_april)
 
 ## Capture days and Gate G2
 
@@ -260,6 +265,7 @@ Gate G2: **not yet** (0 of 2 consecutive weeks covered by scheduled runs alone).
 | Mon 2026-12-14 | covered | workflow_dispatch | 4 |
 | Wed 2026-12-16 | covered | schedule, workflow_dispatch | 0 |
 | Fri 2026-12-18 | covered | schedule, workflow_dispatch | 1 |
+| Mon 2026-12-21 | covered | workflow_dispatch | 0 |
 
 ## Quarantine
 
