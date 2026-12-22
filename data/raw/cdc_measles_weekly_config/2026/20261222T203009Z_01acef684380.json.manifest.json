@@ -1,0 +1,21 @@
+{
+  "bytes": 9194,
+  "capture_key": null,
+  "compression": null,
+  "content_hash": "98b994dff896fc13b1f0b30dfbc44a56335867638103dd97dc5f7725cf7719f2",
+  "ext": "json",
+  "extra": {
+    "capture_id": "gh-51162012703-1:13:cdc_measles_weekly_config",
+    "content_type": "application/json"
+  },
+  "fetched_at_et": "2026-12-22T15:30:09-05:00",
+  "fetched_at_utc": "2026-12-22T20:30:09Z",
+  "http_status": 200,
+  "normaliser": "json:1",
+  "parser_hint": "cdc_measles_weekly_config",
+  "raw_path": "data/raw/cdc_measles_weekly_config/2026/20261222T203009Z_01acef684380.json",
+  "sha256": "01acef684380e68efafe180bcc399acbb0c8cba663c29b8fa923c068755bb14c",
+  "source_id": "cdc_measles_weekly_config",
+  "stored_sha256": "01acef684380e68efafe180bcc399acbb0c8cba663c29b8fa923c068755bb14c",
+  "url": "https://www.cdc.gov/measles/weekly-cases-chart.json"
+}

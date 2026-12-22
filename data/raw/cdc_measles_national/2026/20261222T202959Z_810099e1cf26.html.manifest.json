@@ -1,0 +1,21 @@
+{
+  "bytes": 107041,
+  "capture_key": null,
+  "compression": null,
+  "content_hash": "7c87e2674b64a445710708216675c9f4bebc6eae7bb5c81528d16dd6f0f61e8b",
+  "ext": "html",
+  "extra": {
+    "capture_id": "gh-51162012703-1:11:cdc_measles_national",
+    "content_type": "text/html"
+  },
+  "fetched_at_et": "2026-12-22T15:29:59-05:00",
+  "fetched_at_utc": "2026-12-22T20:29:59Z",
+  "http_status": 200,
+  "normaliser": "generic_text:1",
+  "parser_hint": "cdc_measles_national",
+  "raw_path": "data/raw/cdc_measles_national/2026/20261222T202959Z_810099e1cf26.html",
+  "sha256": "810099e1cf262dd6af6a5fbd9579791a9e19a13955abf49c8376ab767520c394",
+  "source_id": "cdc_measles_national",
+  "stored_sha256": "810099e1cf262dd6af6a5fbd9579791a9e19a13955abf49c8376ab767520c394",
+  "url": "https://www.cdc.gov/measles/data-research/index.html"
+}
