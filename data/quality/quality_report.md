@@ -1,6 +1,6 @@
 # Data quality report
 
-Generated 2026-12-26T19:01:45Z by `measles quality` (engine 1.0.0). Latest dashboard data as of 2026-12-23 (DOH refreshed the report 2026-12-23T18:58:29Z). Regenerated on every capture run; flags are the durable record (`data_quality_flag`).
+Generated 2026-12-27T19:02:03Z by `measles quality` (engine 1.0.0). Latest dashboard data as of 2026-12-23 (DOH refreshed the report 2026-12-23T18:58:29Z). Regenerated on every capture run; flags are the durable record (`data_quality_flag`).
 
 Reported counts are a floor. Conflicts below are shown, not resolved (I5). Rows from the sensitivity store (news-derived, secondary) are labelled with their tier and are never used in default views.
 
@@ -30,25 +30,25 @@ Reported counts are a floor. Conflicts below are shown, not resolved (I5). Rows 
 
 ## Capture freshness
 
-- cdc_measles_cases_map: last outcome unchanged, last good 2026-12-26T19:01:32Z (0 h ago)
-- cdc_measles_cases_weekly: last outcome unchanged, last good 2026-12-26T19:01:37Z (0 h ago)
-- cdc_measles_national: last outcome unchanged, last good 2026-12-26T19:01:17Z (0 h ago)
-- cdc_measles_states_config: last outcome unchanged, last good 2026-12-26T19:01:22Z (0 h ago)
-- cdc_measles_weekly_config: last outcome unchanged, last good 2026-12-26T19:01:27Z (0 h ago)
-- census_cartographic: last outcome unchanged, last good 2026-12-26T19:01:12Z (0 h ago)
-- census_commuting: last outcome unchanged, last good 2026-12-26T19:01:05Z (0 h ago)
-- census_commuting_index: last outcome changed, last good 2026-12-26T19:01:11Z (0 h ago)
-- census_popest_agesex: last outcome unchanged, last good 2026-12-26T19:00:59Z (0 h ago)
-- census_popest_totals: last outcome unchanged, last good 2026-12-26T19:00:55Z (0 h ago)
-- doh_dashboard: last outcome changed, last good 2026-12-26T18:05:15Z (1 h ago)
-- doh_han_index: last outcome unchanged, last good 2026-12-26T19:00:39Z (0 h ago)
+- cdc_measles_cases_map: last outcome unchanged, last good 2026-12-27T19:01:50Z (0 h ago)
+- cdc_measles_cases_weekly: last outcome unchanged, last good 2026-12-27T19:01:54Z (0 h ago)
+- cdc_measles_national: last outcome unchanged, last good 2026-12-27T19:01:35Z (0 h ago)
+- cdc_measles_states_config: last outcome unchanged, last good 2026-12-27T19:01:40Z (0 h ago)
+- cdc_measles_weekly_config: last outcome unchanged, last good 2026-12-27T19:01:44Z (0 h ago)
+- census_cartographic: last outcome unchanged, last good 2026-12-27T19:01:29Z (0 h ago)
+- census_commuting: last outcome unchanged, last good 2026-12-27T19:01:23Z (0 h ago)
+- census_commuting_index: last outcome changed, last good 2026-12-27T19:01:29Z (0 h ago)
+- census_popest_agesex: last outcome unchanged, last good 2026-12-27T19:01:17Z (0 h ago)
+- census_popest_totals: last outcome unchanged, last good 2026-12-27T19:01:13Z (0 h ago)
+- doh_dashboard: last outcome changed, last good 2026-12-26T18:05:15Z (25 h ago)
+- doh_han_index: last outcome unchanged, last good 2026-12-27T19:00:57Z (0 h ago)
 - doh_han_pdf: one-time backfill, last good 2026-12-03T16:47:36Z
-- doh_measles_page: last outcome unchanged, last good 2026-12-26T19:00:29Z (0 h ago)
-- doh_newsroom: last outcome unchanged, last good 2026-12-26T19:00:34Z (0 h ago)
+- doh_measles_page: last outcome unchanged, last good 2026-12-27T19:00:47Z (0 h ago)
+- doh_newsroom: last outcome unchanged, last good 2026-12-27T19:00:52Z (0 h ago)
 - doh_release: one-time backfill, last good 2026-10-07T20:06:08Z
-- doh_school_imm_county: last outcome unchanged, last good 2026-12-26T19:00:45Z (0 h ago)
-- doh_school_imm_school: last outcome unchanged, last good 2026-12-26T19:00:49Z (0 h ago)
-- local_hd_lancaster: last outcome unchanged, last good 2026-12-26T19:01:42Z (0 h ago)
+- doh_school_imm_county: last outcome unchanged, last good 2026-12-27T19:01:03Z (0 h ago)
+- doh_school_imm_school: last outcome unchanged, last good 2026-12-27T19:01:07Z (0 h ago)
+- local_hd_lancaster: last outcome changed, last good 2026-12-27T19:02:00Z (0 h ago)
 - wayback_cdx: one-time backfill, last good 2026-12-02T12:37:14Z
 
 ## Implied counts
