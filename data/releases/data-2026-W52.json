@@ -1,0 +1,562 @@
+{
+  "capture_days": {
+    "2026-12-21": {
+      "captures": [
+        "gh-50894218513-1:01:doh_dashboard",
+        "gh-50943685680-1:01:doh_dashboard",
+        "gh-50950293735-1:01:doh_dashboard",
+        "gh-50954157596-1:01:doh_dashboard",
+        "gh-50957893470-1:01:doh_dashboard"
+      ],
+      "covered": true
+    },
+    "2026-12-23": {
+      "captures": [
+        "gh-51433240788-1:01:doh_dashboard",
+        "gh-51465937241-1:01:doh_dashboard",
+        "gh-51470602262-1:01:doh_dashboard",
+        "gh-51478011170-1:01:doh_dashboard",
+        "gh-51486773244-1:01:doh_dashboard"
+      ],
+      "covered": true
+    },
+    "2026-12-25": {
+      "captures": [
+        "gh-51845030022-1:01:doh_dashboard",
+        "gh-51863491381-1:01:doh_dashboard",
+        "gh-51863928034-1:01:doh_dashboard",
+        "gh-51866984392-1:01:doh_dashboard",
+        "gh-51872534843-1:01:doh_dashboard",
+        "gh-51879560411-1:01:doh_dashboard"
+      ],
+      "covered": true
+    }
+  },
+  "captures_in_week": {
+    "blocked": 0,
+    "changed": 31,
+    "failed": 0,
+    "unchanged": 100
+  },
+  "data_commit_sha": "a43acb7c94f827b28ae4c9c8d9167d00c0a5e12d",
+  "flags_raised": {
+    "CUM_DECREASE": 1
+  },
+  "inputs": {
+    "raw_files_in_week": [
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261221T204131Z_0d7b439df1fe.jpg",
+        "sha256": "0d7b439df1fe3d1c0fa66408d4dbf7deb185cc0a9fd526ef36177e290d7ab064",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261221T204131Z_5cfe93482e7d.html.gz",
+        "sha256": "5cfe93482e7dcf2fa7af785d843e4afd5a996cd40809c00947767829c4fd8919",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261221T204131Z_7d296cf6116b.jpg",
+        "sha256": "7d296cf6116b1fecbb349ee8a0b19705e3dfa1608a6502f69c30f39f5f0318e3",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261221T204131Z_962c0d192907.json.gz",
+        "sha256": "962c0d1929079ea7f8b6a11da59248d0cd3355148bee921f91e732f17e52fd5e",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261221T204131Z_ed245b90d7ca.txt",
+        "sha256": "ed245b90d7ca90b2c5a1a52a8fe7044eaf870c8f5aa27845e0bbab03b447e3ae",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/census_commuting_index/2026/20261221T221144Z_4843830337e3.html.gz",
+        "sha256": "4843830337e38ca319f3b7edbc7fa7cade53b05ae0c609113410e508ac3d35bb",
+        "source_id": "census_commuting_index"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261222T012117Z_0d7b439df1fe.jpg",
+        "sha256": "0d7b439df1fe3d1c0fa66408d4dbf7deb185cc0a9fd526ef36177e290d7ab064",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261222T012117Z_7d296cf6116b.jpg",
+        "sha256": "7d296cf6116b1fecbb349ee8a0b19705e3dfa1608a6502f69c30f39f5f0318e3",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261222T012117Z_8fa5c8c5ab70.html.gz",
+        "sha256": "8fa5c8c5ab7058db9626f76106663a45638eef3a753e0ee808b0641ab52b9dda",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261222T012117Z_98edc124d1bc.json.gz",
+        "sha256": "98edc124d1bc39987ab8062361547a543a22639e9dd167b9b8bbfca59a6a32a2",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261222T020354Z_0d7b439df1fe.jpg",
+        "sha256": "0d7b439df1fe3d1c0fa66408d4dbf7deb185cc0a9fd526ef36177e290d7ab064",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261222T020354Z_7d296cf6116b.jpg",
+        "sha256": "7d296cf6116b1fecbb349ee8a0b19705e3dfa1608a6502f69c30f39f5f0318e3",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261222T020354Z_9b0ccec32cc5.json.gz",
+        "sha256": "9b0ccec32cc5d9028e6248dcc053a3404288b08270c871128822887167c84a55",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261222T020354Z_a2f5ddbd9553.html.gz",
+        "sha256": "a2f5ddbd95539bd435c7d097103ae03a69297d296c4c9768bbcc46ae351697f6",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261222T022818Z_0d7b439df1fe.jpg",
+        "sha256": "0d7b439df1fe3d1c0fa66408d4dbf7deb185cc0a9fd526ef36177e290d7ab064",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261222T022818Z_7d296cf6116b.jpg",
+        "sha256": "7d296cf6116b1fecbb349ee8a0b19705e3dfa1608a6502f69c30f39f5f0318e3",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261222T022818Z_c43384f4b079.html.gz",
+        "sha256": "c43384f4b079edbbaa589b37d0e26183034b7c7007216a7fa98a6b366c195d3b",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261222T022818Z_cac5b69914dc.json.gz",
+        "sha256": "cac5b69914dc67f1fa7eecd5fe7d5d7f9d594159d8e3f0d18152275723078634",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261222T025304Z_0d7b439df1fe.jpg",
+        "sha256": "0d7b439df1fe3d1c0fa66408d4dbf7deb185cc0a9fd526ef36177e290d7ab064",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261222T025304Z_57d9ced4f718.json.gz",
+        "sha256": "57d9ced4f7182185e00077f7ec04b48cf7b82ce2703772aa371a0b9a0c518684",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261222T025304Z_7d296cf6116b.jpg",
+        "sha256": "7d296cf6116b1fecbb349ee8a0b19705e3dfa1608a6502f69c30f39f5f0318e3",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261222T025304Z_7f064cb5dff7.html.gz",
+        "sha256": "7f064cb5dff7a1ce4ed8f8c78e191b1f0057de8f3bdeab8e50ebfd2575037b2b",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261222T195449Z_0d7b439df1fe.jpg",
+        "sha256": "0d7b439df1fe3d1c0fa66408d4dbf7deb185cc0a9fd526ef36177e290d7ab064",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261222T195449Z_4e4b5b259f67.json.gz",
+        "sha256": "4e4b5b259f67e750d7f5418fb0f79227f0d4c411b127784e36ddc90c3cd3165e",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261222T195449Z_7acc0cb00070.html.gz",
+        "sha256": "7acc0cb00070da1a8e202a9a3ffb9b98be2bce378c3973d68a2a55f22a4b14a2",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261222T195449Z_7d296cf6116b.jpg",
+        "sha256": "7d296cf6116b1fecbb349ee8a0b19705e3dfa1608a6502f69c30f39f5f0318e3",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/census_commuting_index/2026/20261222T202950Z_3bdc0be98f64.html.gz",
+        "sha256": "3bdc0be98f64b824dddaae893074266d20cc0f3f5028b809fd9d6f55109f5be2",
+        "source_id": "census_commuting_index"
+      },
+      {
+        "raw_path": "data/raw/cdc_measles_national/2026/20261222T202959Z_810099e1cf26.html",
+        "sha256": "810099e1cf262dd6af6a5fbd9579791a9e19a13955abf49c8376ab767520c394",
+        "source_id": "cdc_measles_national"
+      },
+      {
+        "raw_path": "data/raw/cdc_measles_weekly_config/2026/20261222T203009Z_01acef684380.json",
+        "sha256": "01acef684380e68efafe180bcc399acbb0c8cba663c29b8fa923c068755bb14c",
+        "source_id": "cdc_measles_weekly_config"
+      },
+      {
+        "raw_path": "data/raw/local_hd_lancaster/2026/20261222T203024Z_4e612348ca57.html",
+        "sha256": "4e612348ca575a6dce198180910c195a5f623f33b391dc206ea14a879e42ac94",
+        "source_id": "local_hd_lancaster"
+      },
+      {
+        "raw_path": "data/raw/census_commuting_index/2026/20261223T200601Z_62d759deb68c.html.gz",
+        "sha256": "62d759deb68ceb106cdc8fafe578cc6c338aeada9ee27c7dd42efd983b600aa7",
+        "source_id": "census_commuting_index"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261223T204115Z_1108b1879eba.html.gz",
+        "sha256": "1108b1879ebad34001d97f7ab41d2ecd259ff9d9e7734ec6aad4ee61c62babcf",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261223T204115Z_25723f55634c.jpg",
+        "sha256": "25723f55634c6c1bacfb151e1964522175a66f85ef3aa41ec8a4415268808057",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261223T204115Z_67cd0a89679a.jpg",
+        "sha256": "67cd0a89679a0564bbd26a386e649fbd05d6789303d84248b5f3f56106982ce7",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261223T204115Z_da141713e8aa.json.gz",
+        "sha256": "da141713e8aaaee14802ecbd721eecb9395daed9a37543f383047cdb33acb8de",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261223T204115Z_fd9e2394c1ac.txt",
+        "sha256": "fd9e2394c1ac7f98816280770303f38f896345f9677a92b5d1e5c0e1f472931d",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261223T234250Z_12cc7cfaec7a.html.gz",
+        "sha256": "12cc7cfaec7aae79f8d30c711b450a2b0316d78db5d6521c7e61f2ea9324d82a",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261223T234250Z_25723f55634c.jpg",
+        "sha256": "25723f55634c6c1bacfb151e1964522175a66f85ef3aa41ec8a4415268808057",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261223T234250Z_67cd0a89679a.jpg",
+        "sha256": "67cd0a89679a0564bbd26a386e649fbd05d6789303d84248b5f3f56106982ce7",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261223T234250Z_c0362651b82b.json.gz",
+        "sha256": "c0362651b82ba3e1ad831faae120896446c7380b8ab8b7ad849f0c704f859f92",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261224T001204Z_25723f55634c.jpg",
+        "sha256": "25723f55634c6c1bacfb151e1964522175a66f85ef3aa41ec8a4415268808057",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261224T001204Z_67cd0a89679a.jpg",
+        "sha256": "67cd0a89679a0564bbd26a386e649fbd05d6789303d84248b5f3f56106982ce7",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261224T001204Z_9c313c33a8a2.html.gz",
+        "sha256": "9c313c33a8a2c02f3159804006051691d9ee060a5775d2966bbc4f82d6f1a63c",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261224T001204Z_e27b3d385652.json.gz",
+        "sha256": "e27b3d385652911979485ca7d1192db7bb7699f7c8a981262a9f959f127b2aaa",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261224T005910Z_1db521d501d6.html.gz",
+        "sha256": "1db521d501d696bf2c65acb64a407040ff8aea812eeb94f9d4b0ff61f1222b7c",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261224T005910Z_25723f55634c.jpg",
+        "sha256": "25723f55634c6c1bacfb151e1964522175a66f85ef3aa41ec8a4415268808057",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261224T005910Z_5f70d919725a.json.gz",
+        "sha256": "5f70d919725a71284a4993e31792e3c3ab4a1ae9673044e2fe3a96cee6c09980",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261224T005910Z_67cd0a89679a.jpg",
+        "sha256": "67cd0a89679a0564bbd26a386e649fbd05d6789303d84248b5f3f56106982ce7",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261224T015614Z_25723f55634c.jpg",
+        "sha256": "25723f55634c6c1bacfb151e1964522175a66f85ef3aa41ec8a4415268808057",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261224T015614Z_2db19b0d553e.html.gz",
+        "sha256": "2db19b0d553eec20e0c26e03eaf92f146a186e8ba5d7fc3869bcedec092c66bb",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261224T015614Z_67cd0a89679a.jpg",
+        "sha256": "67cd0a89679a0564bbd26a386e649fbd05d6789303d84248b5f3f56106982ce7",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261224T015614Z_e6288b791c9f.json.gz",
+        "sha256": "e6288b791c9f375ea3684110af962ed9c018f95bf03fa4dc1c19fb4644e6260e",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261224T193040Z_25723f55634c.jpg",
+        "sha256": "25723f55634c6c1bacfb151e1964522175a66f85ef3aa41ec8a4415268808057",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261224T193040Z_67cd0a89679a.jpg",
+        "sha256": "67cd0a89679a0564bbd26a386e649fbd05d6789303d84248b5f3f56106982ce7",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261224T193040Z_7bbf53407008.json.gz",
+        "sha256": "7bbf53407008b88d0d897fb6ea675001ffff3e86200ea09e149004db4c7cf38c",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261224T193040Z_8ecbae2fcb39.html.gz",
+        "sha256": "8ecbae2fcb39160f854b78786e5710500cbdfc810219858b7848943b4f47eb13",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/census_commuting_index/2026/20261224T200938Z_eb76d9068029.html.gz",
+        "sha256": "eb76d9068029b59a1d44ba649ad6f605e17007e5b514240ee664b8edcd0edad0",
+        "source_id": "census_commuting_index"
+      },
+      {
+        "raw_path": "data/raw/local_hd_lancaster/2026/20261224T201012Z_12faef9a6903.html",
+        "sha256": "12faef9a6903292be43affc6d91cbd22b4d7b5a49fcb7d3f4e374e29a38bec08",
+        "source_id": "local_hd_lancaster"
+      },
+      {
+        "raw_path": "data/raw/census_commuting_index/2026/20261225T200046Z_3b2e89b8349a.html.gz",
+        "sha256": "3b2e89b8349aad894b014f15a324383cddc11859f0507c88b7709d08972f0b18",
+        "source_id": "census_commuting_index"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261225T204122Z_25723f55634c.jpg",
+        "sha256": "25723f55634c6c1bacfb151e1964522175a66f85ef3aa41ec8a4415268808057",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261225T204122Z_2a6d93577714.html.gz",
+        "sha256": "2a6d93577714f146f77ab22c86fdc4e4145c337c527d0d5f6ae3788228414ff1",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261225T204122Z_3dbd07c53067.json.gz",
+        "sha256": "3dbd07c530679dbdda00f93385ab65859a1a3cad7e0840886db094369d91394a",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261225T204122Z_67cd0a89679a.jpg",
+        "sha256": "67cd0a89679a0564bbd26a386e649fbd05d6789303d84248b5f3f56106982ce7",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261225T232148Z_25723f55634c.jpg",
+        "sha256": "25723f55634c6c1bacfb151e1964522175a66f85ef3aa41ec8a4415268808057",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261225T232148Z_4322de3ecfc8.html.gz",
+        "sha256": "4322de3ecfc8bd800ec512c6667b793434953bdab043fd84bc4051d04a3170a8",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261225T232148Z_67cd0a89679a.jpg",
+        "sha256": "67cd0a89679a0564bbd26a386e649fbd05d6789303d84248b5f3f56106982ce7",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261225T232148Z_abbe85b8c041.json.gz",
+        "sha256": "abbe85b8c04122e2145e734907984259ba2db7e4face8da32049da6434b41e28",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261225T232549Z_0b2a1ce86c38.json.gz",
+        "sha256": "0b2a1ce86c380e61540a8ff52a9951ca4b64f1e6a2135a1ef9cc383c3af259b5",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261225T232549Z_25723f55634c.jpg",
+        "sha256": "25723f55634c6c1bacfb151e1964522175a66f85ef3aa41ec8a4415268808057",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261225T232549Z_67cd0a89679a.jpg",
+        "sha256": "67cd0a89679a0564bbd26a386e649fbd05d6789303d84248b5f3f56106982ce7",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261225T232549Z_d2440669689d.html.gz",
+        "sha256": "d2440669689d2e7dcdedd9b4239b37f3d596f1e6a372ef46b81f98c81649c8a3",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261225T235325Z_25723f55634c.jpg",
+        "sha256": "25723f55634c6c1bacfb151e1964522175a66f85ef3aa41ec8a4415268808057",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261225T235325Z_456b8381fe66.json.gz",
+        "sha256": "456b8381fe66cbb1505a0cba14fdab361bd7b87cdc4ab75fbb332bc1553b3015",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261225T235325Z_469721ced9d5.html.gz",
+        "sha256": "469721ced9d58a8d8932b22f1a2b245f7a96f1b788d99d5ba72c14dbed60bb6e",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261225T235325Z_67cd0a89679a.jpg",
+        "sha256": "67cd0a89679a0564bbd26a386e649fbd05d6789303d84248b5f3f56106982ce7",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261226T004334Z_2197665e8d06.json.gz",
+        "sha256": "2197665e8d0604316eb0fecee3bd83d3cfdd332f80bbf33028ebcb02a2f6fa02",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261226T004334Z_25723f55634c.jpg",
+        "sha256": "25723f55634c6c1bacfb151e1964522175a66f85ef3aa41ec8a4415268808057",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261226T004334Z_67cd0a89679a.jpg",
+        "sha256": "67cd0a89679a0564bbd26a386e649fbd05d6789303d84248b5f3f56106982ce7",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261226T004334Z_9b4e5c13f195.html.gz",
+        "sha256": "9b4e5c13f1958a86405787356d5e34bb9279fea2886805de240a60f5326c3ac9",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261226T014726Z_25723f55634c.jpg",
+        "sha256": "25723f55634c6c1bacfb151e1964522175a66f85ef3aa41ec8a4415268808057",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261226T014726Z_2f54a5acbc69.html.gz",
+        "sha256": "2f54a5acbc6993a03543f7591f9059d2301228c5cdfc982fce208dce39c803ab",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261226T014726Z_40cf32d50338.json.gz",
+        "sha256": "40cf32d50338b7ef942ad7328b7d1984fb4eeff29f9b7095cf50ca0a7a3c1fe3",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261226T014726Z_67cd0a89679a.jpg",
+        "sha256": "67cd0a89679a0564bbd26a386e649fbd05d6789303d84248b5f3f56106982ce7",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261226T180400Z_25723f55634c.jpg",
+        "sha256": "25723f55634c6c1bacfb151e1964522175a66f85ef3aa41ec8a4415268808057",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261226T180400Z_67cd0a89679a.jpg",
+        "sha256": "67cd0a89679a0564bbd26a386e649fbd05d6789303d84248b5f3f56106982ce7",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261226T180400Z_76034047c9d4.json.gz",
+        "sha256": "76034047c9d4e33133f0b4f50f9f20db211e8c3e73cd4f2614942753d760603a",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/doh_dashboard/2026/20261226T180400Z_ad2a9b58ee6a.html.gz",
+        "sha256": "ad2a9b58ee6a93acfb57ba5bf009d6ec5ce4eab258b1121eb0fa44147980824a",
+        "source_id": "doh_dashboard"
+      },
+      {
+        "raw_path": "data/raw/census_commuting_index/2026/20261226T190105Z_84d47d28ba9f.html.gz",
+        "sha256": "84d47d28ba9f709cc60086f53bcce844c5d08e58daeb2862f458d961972a61d2",
+        "source_id": "census_commuting_index"
+      },
+      {
+        "raw_path": "data/raw/census_commuting_index/2026/20261227T190123Z_6ef7302fac0f.html.gz",
+        "sha256": "6ef7302fac0f2afffce69fd98d3d10982fd9a1639247d5c27848e6011fce9822",
+        "source_id": "census_commuting_index"
+      },
+      {
+        "raw_path": "data/raw/local_hd_lancaster/2026/20261227T190154Z_4e612348ca57.html",
+        "sha256": "4e612348ca575a6dce198180910c195a5f623f33b391dc206ea14a879e42ac94",
+        "source_id": "local_hd_lancaster"
+      }
+    ],
+    "raw_files_total": 1057,
+    "raw_sha256_digest": "6ec3216b47b407b06aeb444a6e6c1222b2c926bcb80aa2de771352c037def60a"
+  },
+  "interpolated_values": 0,
+  "latest_dashboard": {
+    "calendar_year": {
+      "as_of_date": "2026-12-23",
+      "counties_with_cases": 46,
+      "cum_cases": 2018,
+      "deaths": 11,
+      "hospitalizations": 456,
+      "new_7day": 68
+    },
+    "since_april": {
+      "as_of_date": "2026-12-23",
+      "counties_with_cases": null,
+      "cum_cases": 2006,
+      "deaths": 11,
+      "hospitalizations": 455,
+      "new_7day": 68
+    }
+  },
+  "notes": "Counts are a floor. Missed capture days are listed, never filled.",
+  "release": "data-2026-W52",
+  "release_version": "1.0.0",
+  "tables": {
+    "case_county": {
+      "count_definitions_new": [
+        "calendar_year"
+      ],
+      "latest_as_of_date": {
+        "doh_dashboard|calendar_year": "2026-12-23",
+        "doh_dashboard|unknown": "2026-10-16"
+      },
+      "rows_known": 2211,
+      "rows_new": 134
+    },
+    "case_state": {
+      "count_definitions_new": [
+        "calendar_year",
+        "since_april"
+      ],
+      "latest_as_of_date": {
+        "cdc_measles_cases_map|calendar_year": "2026-12-17",
+        "doh_dashboard|calendar_year": "2026-12-23",
+        "doh_dashboard|since_april": "2026-12-23",
+        "doh_release|calendar_year": "2026-10-02",
+        "seed_statewide|calendar_year": "2026-01-30",
+        "seed_statewide|since_april": "2026-08-21",
+        "seed_statewide|unknown": "2026-09-30"
+      },
+      "rows_known": 96,
+      "rows_new": 4
+    },
+    "event": {
+      "rows_known": 15,
+      "rows_new": 0
+    }
+  },
+  "timezone": "America/New_York",
+  "uncovered_days": [],
+  "week": "2026-W52",
+  "week_end_utc": "2026-12-28T05:00:00Z",
+  "week_start_utc": "2026-12-21T05:00:00Z"
+}
