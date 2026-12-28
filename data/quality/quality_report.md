@@ -1,6 +1,6 @@
 # Data quality report
 
-Generated 2026-12-28T20:43:14Z by `measles quality` (engine 1.0.0). Latest dashboard data as of 2026-12-28 (DOH refreshed the report 2026-12-28T20:28:40Z). Regenerated on every capture run; flags are the durable record (`data_quality_flag`).
+Generated 2026-12-28T23:56:00Z by `measles quality` (engine 1.0.0). Latest dashboard data as of 2026-12-28 (DOH refreshed the report 2026-12-28T20:28:40Z). Regenerated on every capture run; flags are the durable record (`data_quality_flag`).
 
 Reported counts are a floor. Conflicts below are shown, not resolved (I5). Rows from the sensitivity store (news-derived, secondary) are labelled with their tier and are never used in default views.
 
@@ -30,25 +30,25 @@ Reported counts are a floor. Conflicts below are shown, not resolved (I5). Rows 
 
 ## Capture freshness
 
-- cdc_measles_cases_map: last outcome unchanged, last good 2026-12-27T19:01:50Z (26 h ago)
-- cdc_measles_cases_weekly: last outcome unchanged, last good 2026-12-27T19:01:54Z (26 h ago)
-- cdc_measles_national: last outcome unchanged, last good 2026-12-27T19:01:35Z (26 h ago)
-- cdc_measles_states_config: last outcome unchanged, last good 2026-12-27T19:01:40Z (26 h ago)
-- cdc_measles_weekly_config: last outcome unchanged, last good 2026-12-27T19:01:44Z (26 h ago)
-- census_cartographic: last outcome unchanged, last good 2026-12-27T19:01:29Z (26 h ago)
-- census_commuting: last outcome unchanged, last good 2026-12-27T19:01:23Z (26 h ago)
-- census_commuting_index: last outcome changed, last good 2026-12-27T19:01:29Z (26 h ago)
-- census_popest_agesex: last outcome unchanged, last good 2026-12-27T19:01:17Z (26 h ago)
-- census_popest_totals: last outcome unchanged, last good 2026-12-27T19:01:13Z (26 h ago)
-- doh_dashboard: last outcome changed, last good 2026-12-28T20:43:12Z (0 h ago)
-- doh_han_index: last outcome unchanged, last good 2026-12-27T19:00:57Z (26 h ago)
+- cdc_measles_cases_map: last outcome unchanged, last good 2026-12-28T23:55:48Z (0 h ago)
+- cdc_measles_cases_weekly: last outcome unchanged, last good 2026-12-28T23:55:52Z (0 h ago)
+- cdc_measles_national: last outcome unchanged, last good 2026-12-28T23:55:32Z (0 h ago)
+- cdc_measles_states_config: last outcome unchanged, last good 2026-12-28T23:55:37Z (0 h ago)
+- cdc_measles_weekly_config: last outcome unchanged, last good 2026-12-28T23:55:42Z (0 h ago)
+- census_cartographic: last outcome unchanged, last good 2026-12-28T23:55:27Z (0 h ago)
+- census_commuting: last outcome unchanged, last good 2026-12-28T23:55:21Z (0 h ago)
+- census_commuting_index: last outcome changed, last good 2026-12-28T23:55:27Z (0 h ago)
+- census_popest_agesex: last outcome unchanged, last good 2026-12-28T23:55:16Z (0 h ago)
+- census_popest_totals: last outcome unchanged, last good 2026-12-28T23:55:11Z (0 h ago)
+- doh_dashboard: last outcome changed, last good 2026-12-28T20:43:12Z (3 h ago)
+- doh_han_index: last outcome unchanged, last good 2026-12-28T23:54:56Z (0 h ago)
 - doh_han_pdf: one-time backfill, last good 2026-12-03T16:47:36Z
-- doh_measles_page: last outcome unchanged, last good 2026-12-27T19:00:47Z (26 h ago)
-- doh_newsroom: last outcome unchanged, last good 2026-12-27T19:00:52Z (26 h ago)
+- doh_measles_page: last outcome unchanged, last good 2026-12-28T23:54:46Z (0 h ago)
+- doh_newsroom: last outcome unchanged, last good 2026-12-28T23:54:51Z (0 h ago)
 - doh_release: one-time backfill, last good 2026-10-07T20:06:08Z
-- doh_school_imm_county: last outcome unchanged, last good 2026-12-27T19:01:03Z (26 h ago)
-- doh_school_imm_school: last outcome unchanged, last good 2026-12-27T19:01:07Z (26 h ago)
-- local_hd_lancaster: last outcome changed, last good 2026-12-27T19:02:00Z (26 h ago)
+- doh_school_imm_county: last outcome unchanged, last good 2026-12-28T23:55:01Z (0 h ago)
+- doh_school_imm_school: last outcome unchanged, last good 2026-12-28T23:55:06Z (0 h ago)
+- local_hd_lancaster: last outcome changed, last good 2026-12-28T23:55:58Z (0 h ago)
 - wayback_cdx: one-time backfill, last good 2026-12-02T12:37:14Z
 
 ## Implied counts
