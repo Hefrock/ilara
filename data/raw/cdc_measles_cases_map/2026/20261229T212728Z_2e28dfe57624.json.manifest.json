@@ -1,0 +1,21 @@
+{
+  "bytes": 87239,
+  "capture_key": null,
+  "compression": null,
+  "content_hash": "a8882623847901d0ae8907e9fbb9bc056665c577ac247c66b9efad544db948f5",
+  "ext": "json",
+  "extra": {
+    "capture_id": "gh-52617244989-1:14:cdc_measles_cases_map",
+    "content_type": "application/json"
+  },
+  "fetched_at_et": "2026-12-29T16:27:28-05:00",
+  "fetched_at_utc": "2026-12-29T21:27:28Z",
+  "http_status": 200,
+  "normaliser": "json:1",
+  "parser_hint": "cdc_measles_cases_map",
+  "raw_path": "data/raw/cdc_measles_cases_map/2026/20261229T212728Z_2e28dfe57624.json",
+  "sha256": "2e28dfe57624d63b19697b432b1470e143a2bb05bd74aa2d30bf825995cd77c6",
+  "source_id": "cdc_measles_cases_map",
+  "stored_sha256": "2e28dfe57624d63b19697b432b1470e143a2bb05bd74aa2d30bf825995cd77c6",
+  "url": "https://www.cdc.gov/wcms/vizdata/measles/MeaslesCasesMap.json"
+}
