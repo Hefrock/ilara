@@ -198,7 +198,19 @@ def test_build_on_curated_data() -> None:
     # known date, or the censored lead before the first snapshot for counties first seen there.
     seeded = (out.seeds.sum(axis=0) > 0).sum()
     assert out.seeds.sum() == params["seeding"]["exposed"] * seeded
-    assert seeded == out.first_known.filter(pl.col("county_fips").is_in(fips)).height
+    # Only counties whose seeding day falls inside the 300-day run are seeded; a county first
+    # known late in the year (42073 on 2026-12-28) seeds after the run ends.
+    sp = params["seeding"]
+    lead = int(sp["lead_days"]["value"])
+    clead = int(sp["censored_lead_days"]["value"])
+    in_run = [
+        f
+        for f, d, c in out.first_known.filter(pl.col("county_fips").is_in(fips))
+        .select("county_fips", "known_by", "censored")
+        .rows()
+        if (d - START).days - (clead if c else lead) < 300
+    ]
+    assert seeded == len(in_run)
     assert out.seeds[(date(2026, 2, 3) - START).days - 21, fips.index("42071")] > 0
     cz = out.first_known.filter(pl.col("censored"))["county_fips"][0]
     t5 = (date(2026, 10, 5) - START).days - int(params["seeding"]["censored_lead_days"]["value"])
